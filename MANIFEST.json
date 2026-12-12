@@ -1,0 +1,321 @@
+[
+  {
+    "path": "models/character.vrm",
+    "bytes": 19342280,
+    "sha256": "d8fb05f33e377df028cb6b9d58c441ce68326c41fa23f6c735d40c65ae3dc710",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Sakurada Fumiriya",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/character_sailor.vrm",
+    "bytes": 18013268,
+    "sha256": "6f7bd88c229e5eb5b4a789fb79bc8072d701cbe7a113f8cdc64c28e8032d7868",
+    "generator": "UniGLTF-1.28",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "おんなのこ１ロング",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/shibu.vrm",
+    "bytes": 17049284,
+    "sha256": "b7bcad5e5890abc4d7c65f9afc31da2445db03197d44f1ec10447f9db5abeaff",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Sendagaya Shibu",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/shino.vrm",
+    "bytes": 15074328,
+    "sha256": "1e177c1a7b14f783a9c48395831db8616260d3bddd4154cb2784b779adca49b5",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Sendagaya Shino",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/victoria.vrm",
+    "bytes": 15479480,
+    "sha256": "b1372131bdbf233f46320146d565f342a7e4f6f4b8f2aefb301f1a283ec07e1e",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Victoria Rubin",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/vita.vrm",
+    "bytes": 14359044,
+    "sha256": "f2bf78f28a24e2f75f5ca0b6c3b646654c394e4b03592dfaa0d0633ef0972b4d",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Vita",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "models/vivi.vrm",
+    "bytes": 18089136,
+    "sha256": "eaf902e041a7a810f1423599ae75682f61184ab6ef0206da9a8ed9caa8ec3a9d",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Vivi",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "anim/Angry.vrma",
+    "bytes": 118448,
+    "sha256": "c86379b1f5c49326becd94008bd2af1ca8e68e13cddd5088b7e1c7c1e2b97260",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Blush.vrma",
+    "bytes": 118448,
+    "sha256": "9057f93fe8add98c781955ebc0df686bec79dbb90cc6351b092a3a4fea8e8edf",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Clapping.vrma",
+    "bytes": 118448,
+    "sha256": "a4165a9ddd02fbccf527f49bce60656bf1ac601630b32d7d70509d8006912ee9",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Goodbye.vrma",
+    "bytes": 118448,
+    "sha256": "6a162b83a0b9b8c1d6ee5c05adf71ccb16f012286bab1dd3b1d69f5a1d3c9fbe",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Jump.vrma",
+    "bytes": 118448,
+    "sha256": "844e47e6f9a1166edcf2c9ce30be50405e693f59da1cf4be88ecadd6ffda667a",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/LookAround.vrma",
+    "bytes": 118448,
+    "sha256": "cf5c51bf07845b29c8f664cea6cf694f05f0d51fbf41a716414b656db72e411f",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Relax.vrma",
+    "bytes": 118448,
+    "sha256": "7de5b0a0e8099d0fa2b6dbdb9e04ee490a77543aa6b1be35bada146bdf43f289",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Sad.vrma",
+    "bytes": 118448,
+    "sha256": "0e2b2f4c13125ed8ad8cf4ed95109949e86ab78b5cbf393be8cefb630a5cf304",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Sleepy.vrma",
+    "bytes": 118448,
+    "sha256": "42b6c81721235d0697c97dbde62e15e7c3bf91d5267205920a9bb150cc19a51f",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Surprised.vrma",
+    "bytes": 118448,
+    "sha256": "04d867433f772d660bf08bdd6057715a0f41f8d0b2365d7285eec88fc19843d9",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Thinking.vrma",
+    "bytes": 118448,
+    "sha256": "0c52edd6e97bd6da23ac1f6c386b6c51bead3be4193c01ca08b39696fb3944f5",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "thumbs/character.png",
+    "bytes": 40830,
+    "sha256": "81a7202a4e8ded6313bb6f98849cb9b4641a9e656c681aad81722e829b97d957"
+  },
+  {
+    "path": "thumbs/character_sailor.png",
+    "bytes": 42838,
+    "sha256": "d4d607c3aca08229cd7d2e33d18a9061482324435f220ac7a345742e2a65115f"
+  },
+  {
+    "path": "thumbs/shibu.png",
+    "bytes": 37819,
+    "sha256": "739372414645b33c7e974d4c21a5c5c3a7057e88abd46ffc8fd53628223691bc"
+  },
+  {
+    "path": "thumbs/shino.png",
+    "bytes": 39819,
+    "sha256": "4d86ed9e81f1ca4b7e2368dac4ee5be220cffea18679bc703d5afdcc60206424"
+  },
+  {
+    "path": "thumbs/victoria.png",
+    "bytes": 39204,
+    "sha256": "5a9722bb1c3ed3351bfcc1cdee570faf7552ddc67eaf84bd99d0de62ed853c8a"
+  },
+  {
+    "path": "thumbs/vita.png",
+    "bytes": 41471,
+    "sha256": "f8fad746e85dce4125e13f57fe721e58422e60c75746476364ef9408a4fab97b"
+  },
+  {
+    "path": "thumbs/vivi.png",
+    "bytes": 44745,
+    "sha256": "89d8b3b480654ea850cf2e95fba950e9a312d1aba7b068d7fd20919d9bbf0ec6"
+  },
+  {
+    "path": "unused/avatar.vrm",
+    "bytes": 16851352,
+    "sha256": "9adf1b44e959d2688d62c2dd558e74315d6aa40e3bf8d281390b7a85dc0df9b7",
+    "generator": "UniGLTF-1.24",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "千駄ヶ谷渋",
+      "author": "VRoidプロジェクト",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=unnecessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
+      "otherPermissionUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=unnecessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
+  },
+  {
+    "path": "unused/xbot.glb",
+    "bytes": 2927376,
+    "sha256": "9ef2790c1321574a3425e8c3e6cfdcb2e077484719621cad3c244d2a7e3cb1ac",
+    "generator": "Khronos glTF Blender I/O v1.0.5",
+    "spec": "",
+    "meta": {},
+    "animations": 7
+  }
+]

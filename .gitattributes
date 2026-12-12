@@ -1,0 +1,9 @@
+# 资产仓里全是二进制（VRM / VRMA / PNG）。通通标 binary：
+# 让 git 不尝试行尾转换（模型里任何一个字节变了，three-vrm 就加载不出来），
+# 也不在 diff / merge 时被当成文本，卡住或产生冲突标记。
+* -text
+
+*.vrm   binary
+*.vrma  binary
+*.glb   binary
+*.png   binary

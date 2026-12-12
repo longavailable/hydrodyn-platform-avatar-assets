@@ -1,0 +1,6 @@
+# 资产就要入库（本仓存在的唯一理由），这里只挡环境垃圾。
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+__pycache__/
