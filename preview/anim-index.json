@@ -1,0 +1,1667 @@
+{
+ "anim/Angry.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 41,
+  "pose": 28,
+  "rootH": 0.204,
+  "rootV": 0.016,
+  "top": [
+   [
+    39.2,
+    "LeftLowerLeg"
+   ],
+   [
+    38.4,
+    "LeftUpperLeg"
+   ],
+   [
+    37.0,
+    "RightUpperLeg"
+   ],
+   [
+    35.6,
+    "RightFoot"
+   ]
+  ],
+  "topPose": [
+   [
+    108.4,
+    "LeftLowerArm"
+   ],
+   [
+    102.7,
+    "RightLowerArm"
+   ],
+   [
+    73.3,
+    "RightHand"
+   ],
+   [
+    65.7,
+    "LeftHand"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Blush.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 49,
+  "pose": 41,
+  "rootH": 0.044,
+  "rootV": 0.008,
+  "top": [
+   [
+    104.4,
+    "LeftUpperArm"
+   ],
+   [
+    84.3,
+    "LeftLowerArm"
+   ],
+   [
+    50.9,
+    "LeftHand"
+   ],
+   [
+    39.2,
+    "LeftLittleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    76.1,
+    "RightUpperArm"
+   ],
+   [
+    68.9,
+    "LeftUpperArm"
+   ],
+   [
+    63.2,
+    "LeftLowerArm"
+   ],
+   [
+    54.4,
+    "LeftIndexIntermediate"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Goodbye.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 48,
+  "pose": 22,
+  "rootH": 0.068,
+  "rootV": 0.017,
+  "top": [
+   [
+    108.4,
+    "LeftUpperArm"
+   ],
+   [
+    94.9,
+    "RightUpperArm"
+   ],
+   [
+    91.3,
+    "LeftLowerArm"
+   ],
+   [
+    72.6,
+    "RightLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    110.6,
+    "LeftLowerArm"
+   ],
+   [
+    97.2,
+    "RightLowerArm"
+   ],
+   [
+    61.7,
+    "LeftUpperArm"
+   ],
+   [
+    56.0,
+    "RightUpperArm"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Jump.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 48,
+  "pose": 35,
+  "rootH": 0.228,
+  "rootV": 0.324,
+  "top": [
+   [
+    100.9,
+    "RightLowerArm"
+   ],
+   [
+    96.8,
+    "LeftLowerArm"
+   ],
+   [
+    55.6,
+    "LeftFoot"
+   ],
+   [
+    53.2,
+    "RightFoot"
+   ]
+  ],
+  "topPose": [
+   [
+    76.5,
+    "RightUpperArm"
+   ],
+   [
+    76.2,
+    "LeftUpperArm"
+   ],
+   [
+    35.8,
+    "RightLowerLeg"
+   ],
+   [
+    27.9,
+    "RightIndexIntermediate"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/LookAround.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 45,
+  "pose": 22,
+  "rootH": 0.219,
+  "rootV": 0.009,
+  "top": [
+   [
+    46.8,
+    "Head"
+   ],
+   [
+    36.8,
+    "Neck"
+   ],
+   [
+    36.2,
+    "LeftFoot"
+   ],
+   [
+    32.1,
+    "Hips"
+   ]
+  ],
+  "topPose": [
+   [
+    76.4,
+    "LeftUpperArm"
+   ],
+   [
+    73.0,
+    "RightUpperArm"
+   ],
+   [
+    26.5,
+    "RightLowerArm"
+   ],
+   [
+    25.3,
+    "LeftLittleProximal"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Relax.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 47,
+  "pose": 38,
+  "rootH": 0.038,
+  "rootV": 0.016,
+  "top": [
+   [
+    101.1,
+    "LeftUpperArm"
+   ],
+   [
+    83.3,
+    "RightUpperArm"
+   ],
+   [
+    62.8,
+    "RightHand"
+   ],
+   [
+    59.8,
+    "LeftHand"
+   ]
+  ],
+  "topPose": [
+   [
+    73.4,
+    "LeftUpperArm"
+   ],
+   [
+    65.5,
+    "RightUpperArm"
+   ],
+   [
+    40.9,
+    "RightLowerArm"
+   ],
+   [
+    35.3,
+    "LeftLowerArm"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Sad.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 46,
+  "pose": 25,
+  "rootH": 0.108,
+  "rootV": 0.006,
+  "top": [
+   [
+    72.0,
+    "RightIndexProximal"
+   ],
+   [
+    69.5,
+    "RightIndexIntermediate"
+   ],
+   [
+    60.1,
+    "RightMiddleDistal"
+   ],
+   [
+    59.6,
+    "RightIndexDistal"
+   ]
+  ],
+  "topPose": [
+   [
+    98.9,
+    "RightUpperArm"
+   ],
+   [
+    97.4,
+    "LeftUpperArm"
+   ],
+   [
+    66.3,
+    "LeftLowerArm"
+   ],
+   [
+    64.4,
+    "RightLowerArm"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Sleepy.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 48,
+  "pose": 34,
+  "rootH": 0.075,
+  "rootV": 0.011,
+  "top": [
+   [
+    84.7,
+    "RightLowerArm"
+   ],
+   [
+    79.2,
+    "RightUpperArm"
+   ],
+   [
+    63.6,
+    "RightLittleProximal"
+   ],
+   [
+    52.3,
+    "Neck"
+   ]
+  ],
+  "topPose": [
+   [
+    75.1,
+    "LeftUpperArm"
+   ],
+   [
+    64.8,
+    "RightUpperArm"
+   ],
+   [
+    37.9,
+    "Neck"
+   ],
+   [
+    34.5,
+    "RightLittleProximal"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Surprised.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 49,
+  "pose": 37,
+  "rootH": 0.09,
+  "rootV": 0.051,
+  "top": [
+   [
+    81.9,
+    "LeftLowerArm"
+   ],
+   [
+    67.5,
+    "LeftHand"
+   ],
+   [
+    62.9,
+    "RightLowerArm"
+   ],
+   [
+    56.5,
+    "RightHand"
+   ]
+  ],
+  "topPose": [
+   [
+    70.1,
+    "LeftUpperArm"
+   ],
+   [
+    56.1,
+    "RightUpperArm"
+   ],
+   [
+    49.8,
+    "RightLowerArm"
+   ],
+   [
+    44.0,
+    "LeftLowerArm"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/Thinking.vrma": {
+  "bytes": 118448,
+  "dur": 3.933,
+  "moving": 43,
+  "pose": 39,
+  "rootH": 0.043,
+  "rootV": 0.021,
+  "top": [
+   [
+    43.9,
+    "LeftLowerArm"
+   ],
+   [
+    43.9,
+    "RightUpperArm"
+   ],
+   [
+    40.7,
+    "RightLowerArm"
+   ],
+   [
+    36.8,
+    "Neck"
+   ]
+  ],
+  "topPose": [
+   [
+    80.8,
+    "LeftUpperArm"
+   ],
+   [
+    69.3,
+    "LeftLowerArm"
+   ],
+   [
+    59.1,
+    "RightLowerArm"
+   ],
+   [
+    54.6,
+    "RightUpperArm"
+   ]
+  ],
+  "tracks": 52
+ },
+ "anim/sw/ArmsCrossed.vrma": {
+  "bytes": 117428,
+  "dur": 4.958,
+  "moving": 51,
+  "pose": 26,
+  "rootH": 0.127,
+  "rootV": 0.03,
+  "top": [
+   [
+    84.4,
+    "rightLowerArm"
+   ],
+   [
+    80.1,
+    "leftLowerArm"
+   ],
+   [
+    61.1,
+    "leftUpperArm"
+   ],
+   [
+    57.9,
+    "rightThumbProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    60.1,
+    "leftUpperArm"
+   ],
+   [
+    57.2,
+    "rightUpperArm"
+   ],
+   [
+    38.5,
+    "rightThumbProximal"
+   ],
+   [
+    36.8,
+    "rightRingProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Backflip.vrma": {
+  "bytes": 71564,
+  "dur": 2.167,
+  "moving": 42,
+  "pose": 29,
+  "rootH": 0.321,
+  "rootV": 0.833,
+  "top": [
+   [
+    173.9,
+    "hips"
+   ],
+   [
+    98.5,
+    "leftLowerLeg"
+   ],
+   [
+    92.8,
+    "leftUpperLeg"
+   ],
+   [
+    88.9,
+    "rightUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    64.1,
+    "rightUpperArm"
+   ],
+   [
+    62.9,
+    "leftUpperArm"
+   ],
+   [
+    43.5,
+    "hips"
+   ],
+   [
+    37.6,
+    "leftLowerArm"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Bashful.vrma": {
+  "bytes": 296368,
+  "dur": 11.0,
+  "moving": 52,
+  "pose": 36,
+  "rootH": 0.37,
+  "rootV": 0.029,
+  "top": [
+   [
+    116.7,
+    "leftHand"
+   ],
+   [
+    68.3,
+    "rightUpperArm"
+   ],
+   [
+    66.3,
+    "rightHand"
+   ],
+   [
+    58.7,
+    "leftUpperArm"
+   ]
+  ],
+  "topPose": [
+   [
+    80.3,
+    "leftUpperArm"
+   ],
+   [
+    63.9,
+    "rightUpperArm"
+   ],
+   [
+    46.7,
+    "rightLittleIntermediate"
+   ],
+   [
+    46.7,
+    "leftLittleIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Bow.vrma": {
+  "bytes": 117412,
+  "dur": 4.958,
+  "moving": 50,
+  "pose": 29,
+  "rootH": 0.359,
+  "rootV": 0.03,
+  "top": [
+   [
+    74.4,
+    "leftUpperLeg"
+   ],
+   [
+    70.0,
+    "rightUpperLeg"
+   ],
+   [
+    67.5,
+    "rightUpperArm"
+   ],
+   [
+    65.5,
+    "leftUpperArm"
+   ]
+  ],
+  "topPose": [
+   [
+    62.4,
+    "leftUpperArm"
+   ],
+   [
+    56.6,
+    "rightUpperArm"
+   ],
+   [
+    34.4,
+    "rightRingProximal"
+   ],
+   [
+    29.0,
+    "rightThumbIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Breakdance.vrma": {
+  "bytes": 80056,
+  "dur": 2.1,
+  "moving": 52,
+  "pose": 42,
+  "rootH": 1.109,
+  "rootV": 0.207,
+  "top": [
+   [
+    97.9,
+    "leftLowerLeg"
+   ],
+   [
+    81.0,
+    "rightToes"
+   ],
+   [
+    80.5,
+    "leftUpperArm"
+   ],
+   [
+    77.4,
+    "rightUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    79.0,
+    "rightLowerLeg"
+   ],
+   [
+    77.9,
+    "rightToes"
+   ],
+   [
+    45.3,
+    "rightHand"
+   ],
+   [
+    41.7,
+    "leftFoot"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Catwalk.vrma": {
+  "bytes": 270932,
+  "dur": 10.0,
+  "moving": 19,
+  "pose": 32,
+  "rootH": 0.018,
+  "rootV": 0.002,
+  "top": [
+   [
+    21.2,
+    "head"
+   ],
+   [
+    18.2,
+    "rightLittleProximal"
+   ],
+   [
+    14.0,
+    "rightIndexProximal"
+   ],
+   [
+    13.3,
+    "leftLittleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    77.1,
+    "leftUpperArm"
+   ],
+   [
+    73.1,
+    "rightUpperArm"
+   ],
+   [
+    45.7,
+    "rightThumbProximal"
+   ],
+   [
+    41.4,
+    "leftThumbProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Clap2.vrma": {
+  "bytes": 117416,
+  "dur": 4.958,
+  "moving": 52,
+  "pose": 28,
+  "rootH": 0.059,
+  "rootV": 0.086,
+  "top": [
+   [
+    93.3,
+    "leftUpperArm"
+   ],
+   [
+    87.7,
+    "rightUpperArm"
+   ],
+   [
+    79.6,
+    "leftLowerArm"
+   ],
+   [
+    73.9,
+    "rightLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    60.5,
+    "leftUpperArm"
+   ],
+   [
+    57.1,
+    "rightUpperArm"
+   ],
+   [
+    30.0,
+    "leftMiddleProximal"
+   ],
+   [
+    28.7,
+    "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Disco.vrma": {
+  "bytes": 178496,
+  "dur": 7.958,
+  "moving": 52,
+  "pose": 29,
+  "rootH": 0.437,
+  "rootV": 0.153,
+  "top": [
+   [
+    171.1,
+    "hips"
+   ],
+   [
+    129.1,
+    "leftUpperArm"
+   ],
+   [
+    126.9,
+    "rightUpperArm"
+   ],
+   [
+    103.8,
+    "leftLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    61.2,
+    "leftUpperArm"
+   ],
+   [
+    55.6,
+    "rightUpperArm"
+   ],
+   [
+    47.3,
+    "rightThumbIntermediate"
+   ],
+   [
+    46.2,
+    "leftRingProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Facepalm.vrma": {
+  "bytes": 117420,
+  "dur": 4.958,
+  "moving": 45,
+  "pose": 26,
+  "rootH": 0.043,
+  "rootV": 0.008,
+  "top": [
+   [
+    107.9,
+    "rightLowerArm"
+   ],
+   [
+    55.0,
+    "rightUpperArm"
+   ],
+   [
+    52.3,
+    "rightHand"
+   ],
+   [
+    48.5,
+    "rightThumbProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    63.1,
+    "leftUpperArm"
+   ],
+   [
+    54.9,
+    "rightUpperArm"
+   ],
+   [
+    37.6,
+    "rightThumbIntermediate"
+   ],
+   [
+    27.5,
+    "leftMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Happy.vrma": {
+  "bytes": 270924,
+  "dur": 10.0,
+  "moving": 52,
+  "pose": 36,
+  "rootH": 0.258,
+  "rootV": 0.007,
+  "top": [
+   [
+    80.0,
+    "leftHand"
+   ],
+   [
+    74.6,
+    "rightHand"
+   ],
+   [
+    72.7,
+    "rightUpperArm"
+   ],
+   [
+    57.4,
+    "leftUpperArm"
+   ]
+  ],
+  "topPose": [
+   [
+    80.3,
+    "leftUpperArm"
+   ],
+   [
+    63.9,
+    "rightUpperArm"
+   ],
+   [
+    46.7,
+    "rightLittleIntermediate"
+   ],
+   [
+    46.7,
+    "leftLittleIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/HappyIdle.vrma": {
+  "bytes": 91080,
+  "dur": 2.933,
+  "moving": 43,
+  "pose": 41,
+  "rootH": 0.035,
+  "rootV": 0.043,
+  "top": [
+   [
+    50.7,
+    "leftUpperArm"
+   ],
+   [
+    38.6,
+    "leftLowerArm"
+   ],
+   [
+    33.6,
+    "leftHand"
+   ],
+   [
+    22.5,
+    "rightHand"
+   ]
+  ],
+  "topPose": [
+   [
+    66.7,
+    "rightUpperArm"
+   ],
+   [
+    57.8,
+    "leftUpperArm"
+   ],
+   [
+    36.1,
+    "leftThumbDistal"
+   ],
+   [
+    35.8,
+    "leftThumbProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/HipHop.vrma": {
+  "bytes": 178500,
+  "dur": 7.958,
+  "moving": 52,
+  "pose": 34,
+  "rootH": 0.336,
+  "rootV": 0.353,
+  "top": [
+   [
+    128.1,
+    "rightUpperArm"
+   ],
+   [
+    121.2,
+    "leftLowerArm"
+   ],
+   [
+    109.8,
+    "hips"
+   ],
+   [
+    97.2,
+    "rightLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    60.6,
+    "leftUpperArm"
+   ],
+   [
+    56.4,
+    "rightUpperArm"
+   ],
+   [
+    42.8,
+    "leftMiddleProximal"
+   ],
+   [
+    39.7,
+    "rightLowerArm"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Idle.vrma": {
+  "bytes": 303188,
+  "dur": 6.033,
+  "moving": 19,
+  "pose": 22,
+  "rootH": 0.0,
+  "rootV": 0.0,
+  "top": [
+   [
+    8.6,
+    "rightLittleProximal"
+   ],
+   [
+    8.2,
+    "leftLittleProximal"
+   ],
+   [
+    7.4,
+    "rightThumbIntermediate"
+   ],
+   [
+    6.9,
+    "rightLittleIntermediate"
+   ]
+  ],
+  "topPose": [
+   [
+    66.5,
+    "leftUpperArm"
+   ],
+   [
+    62.4,
+    "rightUpperArm"
+   ],
+   [
+    31.2,
+    "leftThumbProximal"
+   ],
+   [
+    30.6,
+    "rightLittleIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/NodYes.vrma": {
+  "bytes": 117416,
+  "dur": 4.958,
+  "moving": 40,
+  "pose": 26,
+  "rootH": 0.033,
+  "rootV": 0.003,
+  "top": [
+   [
+    42.3,
+    "head"
+   ],
+   [
+    24.1,
+    "rightLittleProximal"
+   ],
+   [
+    16.1,
+    "rightRingProximal"
+   ],
+   [
+    15.6,
+    "neck"
+   ]
+  ],
+  "topPose": [
+   [
+    62.6,
+    "leftUpperArm"
+   ],
+   [
+    55.7,
+    "rightUpperArm"
+   ],
+   [
+    30.1,
+    "rightLittleProximal"
+   ],
+   [
+    29.7,
+    "rightMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/RunFlip.vrma": {
+  "bytes": 73268,
+  "dur": 2.233,
+  "moving": 42,
+  "pose": 35,
+  "rootH": 1.806,
+  "rootV": 1.217,
+  "top": [
+   [
+    177.4,
+    "hips"
+   ],
+   [
+    95.7,
+    "leftLowerLeg"
+   ],
+   [
+    93.2,
+    "leftHand"
+   ],
+   [
+    91.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    100.0,
+    "leftLowerLeg"
+   ],
+   [
+    96.1,
+    "rightLittleProximal"
+   ],
+   [
+    94.7,
+    "leftLowerArm"
+   ],
+   [
+    92.4,
+    "rightLittleIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Salute.vrma": {
+  "bytes": 117416,
+  "dur": 4.958,
+  "moving": 52,
+  "pose": 27,
+  "rootH": 0.053,
+  "rootV": 0.03,
+  "top": [
+   [
+    96.7,
+    "rightLowerArm"
+   ],
+   [
+    80.7,
+    "rightUpperArm"
+   ],
+   [
+    61.2,
+    "rightHand"
+   ],
+   [
+    57.1,
+    "leftIndexProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    59.9,
+    "leftUpperArm"
+   ],
+   [
+    55.6,
+    "rightUpperArm"
+   ],
+   [
+    48.8,
+    "rightLittleProximal"
+   ],
+   [
+    48.1,
+    "rightRingProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Samba.vrma": {
+  "bytes": 566116,
+  "dur": 23.867,
+  "moving": 52,
+  "pose": 38,
+  "rootH": 1.131,
+  "rootV": 0.289,
+  "top": [
+   [
+    179.8,
+    "hips"
+   ],
+   [
+    139.5,
+    "leftUpperArm"
+   ],
+   [
+    139.2,
+    "rightHand"
+   ],
+   [
+    120.6,
+    "head"
+   ]
+  ],
+  "topPose": [
+   [
+    97.1,
+    "rightHand"
+   ],
+   [
+    84.1,
+    "hips"
+   ],
+   [
+    72.4,
+    "leftUpperArm"
+   ],
+   [
+    68.9,
+    "leftLowerArm"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/ShakeNo.vrma": {
+  "bytes": 117420,
+  "dur": 4.958,
+  "moving": 48,
+  "pose": 26,
+  "rootH": 0.006,
+  "rootV": 0.003,
+  "top": [
+   [
+    84.7,
+    "rightLowerArm"
+   ],
+   [
+    83.3,
+    "rightHand"
+   ],
+   [
+    65.8,
+    "rightUpperArm"
+   ],
+   [
+    48.9,
+    "rightMiddleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    61.5,
+    "leftUpperArm"
+   ],
+   [
+    56.0,
+    "rightUpperArm"
+   ],
+   [
+    30.6,
+    "rightRingProximal"
+   ],
+   [
+    28.9,
+    "rightMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Shrug.vrma": {
+  "bytes": 117416,
+  "dur": 4.958,
+  "moving": 47,
+  "pose": 27,
+  "rootH": 0.028,
+  "rootV": 0.015,
+  "top": [
+   [
+    66.4,
+    "rightHand"
+   ],
+   [
+    55.9,
+    "leftLowerArm"
+   ],
+   [
+    55.5,
+    "leftHand"
+   ],
+   [
+    51.2,
+    "rightLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    61.7,
+    "leftUpperArm"
+   ],
+   [
+    57.3,
+    "rightUpperArm"
+   ],
+   [
+    31.3,
+    "rightRingProximal"
+   ],
+   [
+    31.2,
+    "rightMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Surprised2.vrma": {
+  "bytes": 117420,
+  "dur": 4.958,
+  "moving": 51,
+  "pose": 29,
+  "rootH": 0.175,
+  "rootV": 0.03,
+  "top": [
+   [
+    107.8,
+    "leftLowerArm"
+   ],
+   [
+    102.7,
+    "rightLowerArm"
+   ],
+   [
+    92.3,
+    "rightUpperArm"
+   ],
+   [
+    92.0,
+    "leftUpperArm"
+   ]
+  ],
+  "topPose": [
+   [
+    61.0,
+    "leftUpperArm"
+   ],
+   [
+    56.5,
+    "rightUpperArm"
+   ],
+   [
+    49.0,
+    "rightRingProximal"
+   ],
+   [
+    47.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Thinking2.vrma": {
+  "bytes": 117420,
+  "dur": 4.958,
+  "moving": 52,
+  "pose": 26,
+  "rootH": 0.142,
+  "rootV": 0.016,
+  "top": [
+   [
+    103.0,
+    "rightLowerArm"
+   ],
+   [
+    73.7,
+    "leftLowerArm"
+   ],
+   [
+    70.5,
+    "leftHand"
+   ],
+   [
+    58.3,
+    "rightUpperArm"
+   ]
+  ],
+  "topPose": [
+   [
+    61.4,
+    "leftUpperArm"
+   ],
+   [
+    55.2,
+    "rightUpperArm"
+   ],
+   [
+    38.6,
+    "rightThumbIntermediate"
+   ],
+   [
+    30.5,
+    "rightRingProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Uprock.vrma": {
+  "bytes": 74960,
+  "dur": 2.3,
+  "moving": 50,
+  "pose": 42,
+  "rootH": 0.934,
+  "rootV": 0.184,
+  "top": [
+   [
+    107.4,
+    "leftLowerArm"
+   ],
+   [
+    96.0,
+    "rightLowerArm"
+   ],
+   [
+    83.6,
+    "leftHand"
+   ],
+   [
+    77.3,
+    "hips"
+   ]
+  ],
+  "topPose": [
+   [
+    99.4,
+    "leftLowerArm"
+   ],
+   [
+    85.3,
+    "rightLowerArm"
+   ],
+   [
+    57.3,
+    "rightUpperArm"
+   ],
+   [
+    50.5,
+    "leftHand"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Walk.vrma": {
+  "bytes": 46068,
+  "dur": 1.167,
+  "moving": 46,
+  "pose": 39,
+  "rootH": 0.056,
+  "rootV": 0.046,
+  "top": [
+   [
+    52.0,
+    "rightToes"
+   ],
+   [
+    51.3,
+    "leftLowerLeg"
+   ],
+   [
+    45.1,
+    "leftToes"
+   ],
+   [
+    41.4,
+    "leftUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    60.0,
+    "leftUpperArm"
+   ],
+   [
+    58.6,
+    "rightUpperArm"
+   ],
+   [
+    53.5,
+    "leftLowerLeg"
+   ],
+   [
+    43.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/Wave.vrma": {
+  "bytes": 117416,
+  "dur": 4.958,
+  "moving": 46,
+  "pose": 25,
+  "rootH": 0.018,
+  "rootV": 0.003,
+  "top": [
+   [
+    87.7,
+    "rightLowerArm"
+   ],
+   [
+    86.5,
+    "rightUpperArm"
+   ],
+   [
+    65.6,
+    "rightHand"
+   ],
+   [
+    40.1,
+    "rightMiddleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    61.9,
+    "leftUpperArm"
+   ],
+   [
+    55.8,
+    "rightUpperArm"
+   ],
+   [
+    46.9,
+    "rightMiddleProximal"
+   ],
+   [
+    46.4,
+    "leftMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WaveBoth.vrma": {
+  "bytes": 117424,
+  "dur": 4.958,
+  "moving": 51,
+  "pose": 28,
+  "rootH": 0.058,
+  "rootV": 0.12,
+  "top": [
+   [
+    103.4,
+    "leftUpperArm"
+   ],
+   [
+    101.3,
+    "leftLowerArm"
+   ],
+   [
+    96.8,
+    "rightUpperArm"
+   ],
+   [
+    87.0,
+    "rightLowerArm"
+   ]
+  ],
+  "topPose": [
+   [
+    63.5,
+    "leftUpperArm"
+   ],
+   [
+    56.5,
+    "rightUpperArm"
+   ],
+   [
+    34.4,
+    "rightRingProximal"
+   ],
+   [
+    33.8,
+    "rightMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WaveDance.vrma": {
+  "bytes": 457520,
+  "dur": 15.967,
+  "moving": 46,
+  "pose": 25,
+  "rootH": 0.614,
+  "rootV": 0.158,
+  "top": [
+   [
+    144.7,
+    "rightLowerArm"
+   ],
+   [
+    132.1,
+    "leftLowerArm"
+   ],
+   [
+    112.4,
+    "leftUpperArm"
+   ],
+   [
+    104.9,
+    "rightHand"
+   ]
+  ],
+  "topPose": [
+   [
+    38.7,
+    "rightThumbProximal"
+   ],
+   [
+    34.5,
+    "leftThumbProximal"
+   ],
+   [
+    31.1,
+    "rightLittleProximal"
+   ],
+   [
+    27.9,
+    "leftLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WeightShift.vrma": {
+  "bytes": 117428,
+  "dur": 4.958,
+  "moving": 48,
+  "pose": 29,
+  "rootH": 0.432,
+  "rootV": 0.058,
+  "top": [
+   [
+    67.2,
+    "rightLowerArm"
+   ],
+   [
+    62.8,
+    "leftLowerArm"
+   ],
+   [
+    59.7,
+    "leftFoot"
+   ],
+   [
+    55.1,
+    "rightLowerLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    61.2,
+    "leftUpperArm"
+   ],
+   [
+    55.7,
+    "rightUpperArm"
+   ],
+   [
+    32.9,
+    "rightRingProximal"
+   ],
+   [
+    32.0,
+    "leftMiddleProximal"
+   ]
+  ],
+  "tracks": 53
+ }
+}

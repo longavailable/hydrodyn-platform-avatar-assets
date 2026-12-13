@@ -72,15 +72,21 @@ def sha256(path: Path) -> str:
 
 
 def scan() -> list[dict]:
+    """递归扫资产目录。
+
+    子目录是必需的：动作按授权分成 anim/（MIT）、anim/sw/（Shapeweld）、
+    anim/sw/（第三方动作），只扫一层会让它们从清单里凭空消失 ——
+    清单是「能不能举证」的唯一凭据，漏项比漏文件严重。
+    """
     out = []
     for rel in ("models", "anim", "thumbs", "unused"):
         d = ROOT / rel
         if not d.is_dir():
             continue
-        for p in sorted(d.iterdir()):
-            if p.suffix.lower() not in (".vrm", ".vrma", ".glb", ".png"):
+        for p in sorted(d.rglob("*")):
+            if not p.is_file() or p.suffix.lower() not in (".vrm", ".vrma", ".glb", ".png"):
                 continue
-            row = {"path": f"{rel}/{p.name}",
+            row = {"path": p.relative_to(ROOT).as_posix(),
                    "bytes": p.stat().st_size,
                    "sha256": sha256(p)}
             if p.suffix.lower() in (".vrm", ".vrma", ".glb"):

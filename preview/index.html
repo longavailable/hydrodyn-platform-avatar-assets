@@ -1,0 +1,590 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>数字人资产预览 · avatar-assets</title>
+<link rel="icon" href="data:,">
+<style>
+  :root{
+    --bg:#eef1f5; --panel:#fff; --ink:#1b2330; --dim:#6b7787; --line:#d8dee8;
+    --on:#2563eb; --onbg:#e8efff; --warn:#b45309; --warnbg:#fef3c7; --ok:#15803d;
+  }
+  *{box-sizing:border-box}
+  html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);
+    font:13px/1.5 "Segoe UI","Microsoft YaHei",system-ui,sans-serif;overflow:hidden}
+  #app{display:grid;grid-template-columns:300px 1fr;height:100%}
+
+  aside{background:var(--panel);border-right:1px solid var(--line);display:flex;
+    flex-direction:column;min-height:0}
+  .head{padding:9px 12px 7px;border-bottom:1px solid var(--line)}
+  .head b{font-size:13px}
+  .head small{display:block;color:var(--dim);font-size:11px;margin-top:1px}
+  .tabs{display:flex;gap:6px;padding:8px 10px 6px}
+  .tab{flex:1;height:25px;border:1px solid var(--line);border-radius:4px;background:#fff;
+    font:12px inherit;color:var(--dim);cursor:pointer}
+  .tab.on{background:var(--on);border-color:var(--on);color:#fff}
+  #filter{margin:2px 10px 8px;padding:0 8px;border:1px solid var(--line);border-radius:4px;
+    font:12px inherit;color:var(--ink);width:calc(100% - 20px);height:25px}
+  #list{flex:1;overflow:auto;padding:0 8px 12px}
+
+  .grp{color:var(--dim);font-size:11px;padding:9px 4px 4px;letter-spacing:.03em}
+  .it{display:flex;align-items:center;gap:7px;padding:4px 7px;border-radius:4px;cursor:pointer;
+    border:1px solid transparent;min-height:0}
+  .it:hover{background:#f4f7fb}
+  .it.on{background:var(--onbg);border-color:#c7d9ff}
+  .it img{width:28px;height:28px;border-radius:3px;object-fit:cover;background:#f0f3f8;flex:none}
+  .it .nm{min-width:0;flex:1}
+  .it .nm b{display:block;font-weight:600;font-size:12px;white-space:nowrap;overflow:hidden;
+    text-overflow:ellipsis}
+  .it .nm i{display:block;font-style:normal;color:var(--dim);font-size:10.5px;
+    white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+  .bdg{font-size:9.5px;padding:0 3px;border-radius:3px;flex:none;line-height:14px}
+  .bdg.w{background:var(--warnbg);color:var(--warn)}
+  .bdg.o{background:#e8f5ec;color:var(--ok)}
+
+  main{display:flex;flex-direction:column;min-width:0;min-height:0}
+  #stage{flex:1;position:relative;min-height:0}
+  #stage canvas{display:block}
+  #hud{position:absolute;left:10px;top:10px;background:rgba(255,255,255,.94);
+    border:1px solid var(--line);border-radius:5px;padding:7px 9px;
+    font:11px/1.6 ui-monospace,Consolas,monospace;max-width:56%;white-space:pre-wrap;
+    pointer-events:none}
+  #meta{position:absolute;right:10px;top:10px;background:rgba(255,255,255,.94);
+    border:1px solid var(--line);border-radius:5px;padding:7px 9px;max-width:34%;
+    font:11px/1.65 ui-monospace,Consolas,monospace;white-space:pre-wrap;
+    max-height:60%;overflow:auto}
+  #meta .k{color:var(--dim)}
+  #bar{background:var(--panel);border-top:1px solid var(--line);padding:8px 12px;
+    display:flex;flex-wrap:wrap;gap:8px 12px;align-items:center}
+  button{height:25px;padding:0 10px;border:1px solid var(--line);background:#fff;border-radius:4px;
+    font:12px inherit;color:var(--ink);cursor:pointer}
+  button:hover{background:#f4f7fb}
+  button.pri{background:var(--on);border-color:var(--on);color:#fff}
+  button.pri:hover{filter:brightness(1.06)}
+  label.f{display:inline-flex;align-items:center;gap:5px;color:var(--dim);font-size:12px}
+  select{height:25px;border:1px solid var(--line);border-radius:4px;font:12px inherit;
+    color:var(--ink);padding:0 4px;max-width:220px}
+  #seek{flex:1;min-width:140px;height:25px;margin:0}
+  #tnum{font:12px ui-monospace,Consolas,monospace;color:var(--dim);min-width:84px;text-align:right}
+  .sep{width:1px;height:18px;background:var(--line)}
+  #tip{position:fixed;left:50%;bottom:64px;transform:translateX(-50%);background:#1b2330;
+    color:#fff;font-size:12px;padding:6px 12px;border-radius:4px;opacity:0;
+    transition:opacity .2s;pointer-events:none}
+  #tip.on{opacity:.94}
+</style>
+</head>
+<body>
+<div id="app">
+  <aside>
+    <div class="head">
+      <b>数字人资产预览</b>
+      <small>avatar-assets · <span id="cnt">读取中…</span></small>
+    </div>
+    <div class="tabs">
+      <button class="tab on" data-t="model">形象</button>
+      <button class="tab" data-t="anim">动作</button>
+    </div>
+    <input id="filter" placeholder="过滤（名称 / 文件名）">
+    <div id="list"></div>
+  </aside>
+
+  <main>
+    <div id="stage">
+      <div id="hud">加载中…</div>
+      <div id="meta"></div>
+    </div>
+    <div id="bar">
+      <button id="play" class="pri">暂停</button>
+      <button id="prev" title="上一个">◀</button>
+      <button id="next" title="下一个">▶</button>
+      <div class="sep"></div>
+      <input id="seek" type="range" min="0" max="1000" value="0" step="1">
+      <span id="tnum">0.00 / 0.00</span>
+      <div class="sep"></div>
+      <label class="f"><input id="loop" type="checkbox" checked>循环</label>
+      <label class="f">速度<select id="rate">
+        <option value="0.25">0.25×</option><option value="0.5">0.5×</option>
+        <option value="1" selected>1×</option></select></label>
+      <label class="f"><input id="cycle" type="checkbox">连播</label>
+      <label class="f"><input id="bones" type="checkbox">显示骨骼名</label>
+      <div class="sep"></div>
+      <button id="rotl" title="左转 30°">⟲</button>
+      <button id="rotr" title="右转 30°">⟳</button>
+      <button id="rot0" title="正对镜头">正</button>
+      <div class="sep"></div>
+      <label class="f">取景<select id="frame">
+        <option value="full" selected>全身</option><option value="half">半身</option>
+        <option value="face">面部</option></select></label>
+    </div>
+  </main>
+</div>
+<div id="tip"></div>
+
+<script type="importmap">
+{"imports":{"three":"./vendor/three/three.module.js",
+            "three/addons/":"./vendor/three/addons/"}}
+</script>
+<script type="module">
+import * as THREE from "three";
+import { GLTFLoader } from "three/addons/loaders/GLTFLoader.js";
+import { VRMLoaderPlugin } from "./vendor/three/three-vrm.module.min.js";
+import { VRMAnimationLoaderPlugin, createVRMAnimationClip } from "./vendor/three/VRMAnimation.js";
+
+/* 资产在仓根，页面在 preview/ 下 —— 所以统一加 "../"。
+   Pages 从仓根发布时 URL 是 /<repo>/preview/index.html，同样成立。 */
+const A = "../";
+
+/* 动作中文名：只是给"这个动作能不能用"提供一眼可读的入口。
+   形象不另编中文名 —— 后端 CATALOG 才是平台口径，这里照实显示文件内的
+   meta.title/meta.name（作者自己起的名字），避免同一形象两套叫法。 */
+const ANIM_CN = {
+  "anim/Relax.vrma":"放松", "anim/LookAround.vrma":"环视", "anim/Thinking.vrma":"思考",
+  "anim/Surprised.vrma":"惊讶", "anim/Blush.vrma":"害羞脸红", "anim/Sad.vrma":"难过",
+  "anim/Angry.vrma":"生气", "anim/Sleepy.vrma":"困倦", "anim/Jump.vrma":"跳一下",
+  "anim/Goodbye.vrma":"告别",
+  "anim/sw/Wave.vrma":"单手挥", "anim/sw/Bow.vrma":"鞠躬", "anim/sw/NodYes.vrma":"点头",
+  "anim/sw/ArmsCrossed.vrma":"抱臂", "anim/sw/Bashful.vrma":"害羞",
+  "anim/sw/Backflip.vrma":"后空翻", "anim/sw/Breakdance.vrma":"霹雳舞",
+  "anim/sw/Catwalk.vrma":"走秀步", "anim/sw/Clap2.vrma":"鼓掌（1.5×）",
+  "anim/sw/Disco.vrma":"迪斯科", "anim/sw/Facepalm.vrma":"捂脸",
+  "anim/sw/Happy.vrma":"开心", "anim/sw/HappyIdle.vrma":"开心待机",
+  "anim/sw/HipHop.vrma":"嘻哈", "anim/sw/Idle.vrma":"待机（站得很静）",
+  "anim/sw/RunFlip.vrma":"助跑翻", "anim/sw/Salute.vrma":"敬礼",
+  "anim/sw/Samba.vrma":"桑巴", "anim/sw/ShakeNo.vrma":"摇头",
+  "anim/sw/Shrug.vrma":"耸肩", "anim/sw/Surprised2.vrma":"惊讶 2",
+  "anim/sw/Thinking2.vrma":"思考 2", "anim/sw/Uprock.vrma":"摇滚步",
+  "anim/sw/Walk.vrma":"走路", "anim/sw/WaveBoth.vrma":"双手挥",
+  "anim/sw/WaveDance.vrma":"挥手舞", "anim/sw/WeightShift.vrma":"换重心（默认待机）",
+};
+
+const stage = document.getElementById("stage");
+const hud = document.getElementById("hud");
+const metaBox = document.getElementById("meta");
+const $ = (id) => document.getElementById(id);
+const W = () => stage.clientWidth, H = () => stage.clientHeight;
+
+/* ---------- 渲染器 ---------- */
+const renderer = new THREE.WebGLRenderer({ alpha: true, antialias: true, preserveDrawingBuffer: true });
+renderer.setPixelRatio(Math.min(devicePixelRatio, 2));
+renderer.setSize(W(), H());
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.12;
+stage.appendChild(renderer.domElement);
+
+const scene = new THREE.Scene();
+scene.background = new THREE.Color(0xeef1f5);
+const camera = new THREE.PerspectiveCamera(28, W() / H(), 0.1, 40);
+scene.add(new THREE.HemisphereLight(0xffffff, 0x405060, 1.05));
+const key = new THREE.DirectionalLight(0xfff2e0, 1.5); key.position.set(1.5, 3.0, -2.4); scene.add(key);
+const fill = new THREE.DirectionalLight(0xcfe0ff, 0.4); fill.position.set(-2.4, 1.6, -1.6); scene.add(fill);
+
+/* 取景与缩略图同一套参数（可见高 1.85 / 视线 0.925 / fov 28），
+   这样预览里看到的人是"目录里那张缩略图"的同一机位。 */
+const FRAMES = { full: [1.85, 0.925], half: [1.0, 1.32], face: [0.42, 1.58] };
+let spin = 0;      // 用户额外旋转（±30° 步进）
+let baseYaw = 0;   // 模型自身基础朝向：VRM 1.0 需要 π
+function applyCam() {
+  const [vh, eye] = FRAMES[$("frame").value];
+  const dist = (vh / 2) / Math.tan((28 * Math.PI) / 360);
+  camera.position.set(0, eye + vh * 0.02, -dist);
+  camera.lookAt(0, eye, 0);
+}
+applyCam();
+
+/* ---------- 状态 ---------- */
+const S = { vrm:null, mixer:null, act:null, clip:null, name:"", model:"",
+            playing:true, loop:true, rate:1, cycle:false, cycleAt:0, face:"", seq:0 };
+const clipCache = new Map();
+const RATES = {};          // 动作路径 -> timeScale，来自 ../anim/tuning.json
+let MODELS = [], ANIMS = [], tab = "model";
+
+function tip(msg) {
+  const t = $("tip"); t.textContent = msg; t.classList.add("on");
+  clearTimeout(tip._h); tip._h = setTimeout(() => t.classList.remove("on"), 1600);
+}
+
+/* ---------- 骨骼名标注 ---------- */
+const boneLayer = new THREE.Group();
+scene.add(boneLayer);
+function clearBones() {
+  boneLayer.traverse((o) => { if (o.isSprite) { o.material.map?.dispose(); o.material.dispose(); } });
+  boneLayer.clear();
+}
+function labelTexture(text) {
+  const c = document.createElement("canvas");
+  const pad = 4, fs = 20;
+  const g = c.getContext("2d");
+  g.font = `${fs}px ui-monospace,Consolas,monospace`;
+  c.width = Math.ceil(g.measureText(text).width) + pad * 2;
+  c.height = fs + pad * 2;
+  const g2 = c.getContext("2d");
+  g2.font = `${fs}px ui-monospace,Consolas,monospace`;
+  g2.fillStyle = "rgba(20,28,42,.82)";
+  g2.fillRect(0, 0, c.width, c.height);
+  g2.fillStyle = "#fff";
+  g2.textBaseline = "middle";
+  g2.fillText(text, pad, c.height / 2);
+  const tex = new THREE.CanvasTexture(c);
+  tex.colorSpace = THREE.SRGBColorSpace;
+  return tex;
+}
+function buildBones() {
+  clearBones();
+  if (!$("bones").checked || !S.vrm) return;
+  const h = S.vrm.humanoid;
+  const names = ["hips","spine","chest","neck","head","leftUpperArm","leftLowerArm","leftHand",
+                 "rightUpperArm","rightLowerArm","rightHand","leftUpperLeg","leftLowerLeg",
+                 "rightUpperLeg","rightLowerLeg"];
+  const Hgt = 0.052;      // 世界坐标下标签高度：太小在 1440 宽的画面里读不出字
+  for (const n of names) {
+    const b = h.getRawBoneNode(n);
+    if (!b) continue;
+    const tex = labelTexture(n);
+    const sp = new THREE.Sprite(new THREE.SpriteMaterial({ map: tex, depthTest: false, transparent: true }));
+    sp.scale.set(tex.image.width / tex.image.height * Hgt, Hgt, 1);
+    // 左右分侧偏移：两侧手臂的标签往各自外侧推，中间的往上方推，
+    // 否则抱臂/思考这种姿态下 5 个标签全叠在胸口。
+    const off = new THREE.Vector3(
+      n.startsWith("left") ? -0.30 : n.startsWith("right") ? 0.30 : 0,
+      n.startsWith("left") || n.startsWith("right") ? 0 : 0.07, 0);
+    sp.position.copy(b.getWorldPosition(new THREE.Vector3())).add(off);
+    boneLayer.add(sp);
+  }
+}
+function refreshBonePose() {
+  if (!$("bones").checked || !S.vrm) { return; }
+  clearBones(); buildBones();
+}
+
+/* ---------- 模型 ---------- */
+async function loadModel(ent) {
+  S.model = ent.path;
+  hud.textContent = "加载形象 " + ent.path + " …";
+  if (S.vrm) { scene.remove(S.vrm.scene); disposeTree(S.vrm.scene); S.vrm = null; }
+  S.mixer = null; S.act = null; S.clip = null; S.name = "";
+  const loader = new GLTFLoader();
+  loader.register((p) => new VRMLoaderPlugin(p));
+  const gltf = await new Promise((res, rej) =>
+    loader.load(A + ent.path, res, undefined, (e) => rej(new Error("模型加载失败: " + ent.path))));
+  const vrm = gltf.userData.vrm;
+
+  // VRM 0.x 面朝 -Z、1.0 面朝 +Z，摄像机固定在 -Z 一侧 ⇒ 1.0 必须转 180°。
+  // 必须在归一化之前转，否则落地高度按旧朝向算。
+  const flipped = String((vrm.meta && vrm.meta.metaVersion) || "0") === "1";
+  if (flipped) vrm.scene.rotation.y = Math.PI;
+  scene.add(vrm.scene);
+
+  vrm.scene.updateMatrixWorld(true);
+  const box = new THREE.Box3().setFromObject(vrm.scene);
+  vrm.scene.scale.setScalar(1.65 / box.getSize(new THREE.Vector3()).y);
+  vrm.scene.updateMatrixWorld(true);
+  const b2 = new THREE.Box3().setFromObject(vrm.scene);
+  vrm.scene.position.y -= b2.min.y;
+  vrm.scene.updateMatrixWorld(true);
+
+  S.vrm = vrm;
+  S.mixer = new THREE.AnimationMixer(vrm.scene);
+  baseYaw = flipped ? Math.PI : 0;   // 1.0 的 180° 是基础朝向，用户再转 ±30° 叠在它之上
+  spin = 0;
+  S.face = flipped ? "VRM 1.0（已转 180°）" : "VRM 0.x";
+  metaBox.textContent = describeModel(ent);
+  hud.textContent = `${ent.path}\n${S.face}`;
+  window.__ready = ent.path;
+  buildBones();
+  // 给外部脚本量姿势用：手/头相对 hips 的世界坐标，能判断"手到底抬起来没有"。
+  // 阈值类断言靠它，不靠看图。
+  window.__pose = () => {
+    const h = S.vrm.humanoid;
+    const wp = (n) => { const b = h.getRawBoneNode(n);
+      const v = new THREE.Vector3(); b.getWorldPosition(v);
+      return [+v.x.toFixed(3), +v.y.toFixed(3), +v.z.toFixed(3)]; };
+    return { hips: wp("hips"), head: wp("head"), lHand: wp("leftHand"), rHand: wp("rightHand"),
+             lArm: wp("leftUpperArm"), rArm: wp("rightUpperArm"),
+             // 脚底高度：动作如果自带"站得更高"的 hips 平移，脚会离地；靠这个数判
+             lFoot: wp("leftFoot"), rFoot: wp("rightFoot"), lToes: wp("leftToes") };
+  };
+  // 每个 action 的有效权重：分辨"姿势不对"是没加载、还是被别的动作压住了。
+  window.__dbg = () => [...mixerActions.entries()].map(([k, a]) => ({
+    k, w: +a.getEffectiveWeight().toFixed(3), t: +a.time.toFixed(2),
+    on: a.isRunning(), en: a.enabled }));
+}
+
+function describeModel(ent) {
+  const m = ent.meta || {};
+  const L = [];
+  L.push("文件  " + ent.path);
+  L.push("规格  " + ent.spec);
+  L.push("字节  " + (ent.bytes / 1048576).toFixed(1) + " MB");
+  L.push("作者  " + (m.author || m.title || m.name || "（文件内未声明）"));
+  if (m.authors && m.authors.length) L.push("作者  " + m.authors.join(", "));
+  if (m.contactInformation) L.push("联系  " + m.contactInformation);
+  L.push("许可  " + (m.licenseName || m.licenseUrl || "（文件内未声明）"));
+  if (m.allowedUserName || m.avatarPermission) L.push("对象  " + (m.allowedUserName || m.avatarPermission));
+  if (m.commercialUssageName || m.commercialUsage) L.push("商用  " + (m.commercialUssageName || m.commercialUsage));
+  if (m.allowRedistribution !== undefined) L.push("再分发 " + (m.allowRedistribution ? "允许" : "不允许"));
+  if (m.modification) L.push("改动  " + m.modification);
+  if (m.creditNotation) L.push("署名  " + m.creditNotation);
+  if (m.otherLicenseUrl) L.push("许可文本\n      " + m.otherLicenseUrl);
+  if (m.reference) L.push("来源  " + m.reference);
+  return L.join("\n");
+}
+
+function disposeTree(root) {
+  root.traverse((o) => {
+    if (o.geometry) o.geometry.dispose();
+    const m = o.material;
+    if (m) (Array.isArray(m) ? m : [m]).forEach((x) => x.dispose && x.dispose());
+  });
+}
+
+/* ---------- 动作 ---------- */
+// VRMA 只给 humanoid 根一根平移轨道：把它 x/z 冻在首帧，y 原样保留。
+function flattenRoot(clip) {
+  const tr = clip.tracks.filter((t) => /\.position$/.test(t.name));
+  if (tr.length !== 1) return;
+  const v = tr[0].values, x0 = v[0], z0 = v[2];
+  for (let i = 0; i < v.length; i += 3) { v[i] = x0; v[i + 2] = z0; }
+}
+
+async function getClip(path) {
+  const k = S.model + "|" + path;
+  if (clipCache.has(k)) return clipCache.get(k);
+  const al = new GLTFLoader();
+  al.register((p) => new VRMAnimationLoaderPlugin(p));
+  const g = await new Promise((res, rej) => al.load(A + path, res, undefined, rej));
+  const va = (g.userData.vrmAnimations || [])[0] || g.scene.children[0];
+  const clip = createVRMAnimationClip(va, S.vrm);
+  // 与平台同口径：压平 hips 的**水平**根位移（保留竖直，起跳/下蹲靠它）。
+  // 预览要等于产品里的效果，否则 Samba/RunFlip 在这边看着"人没走"，上线才发现跑出画面。
+  flattenRoot(clip);
+  clipCache.set(k, clip);
+  return clip;
+}
+
+async function playAnim(path) {
+  if (!S.vrm) { tip("先选一个形象"); return; }
+  let clip;
+  hud.textContent = "加载动作 " + path + " …";
+  try { clip = await getClip(path); }
+  catch (e) { hud.textContent = "动作加载失败：" + path + "\n" + (e && e.message); return; }
+  S.clip = clip; S.name = path;
+  markOn(path);
+  const act = S.mixer.clipAction(clip);
+  const rate = RATES[path] || 1;      // 与平台共用 anim/tuning.json，这边看到的即平台播的
+  act.reset();
+  act.setEffectiveTimeScale(rate);
+  act.loop = S.loop ? THREE.LoopRepeat : THREE.LoopOnce;
+  act.clampWhenFinished = !S.loop;
+  act.timeScale = S.rate;
+  const seq = ++S.seq;
+  for (const [n, a] of mixerActions) {
+    if (a === act) continue;
+    a.fadeOut(0.22);
+    // fadeOut 只把权重降到 0，action 仍在运行；不 stop 的话权重归一化会把
+    // 残留姿势混进来（连续点多个动作后看到的人不是当前这条）。
+    // 用世代号兜住"淡出期间又点回同一个动作"的情况，否则定时器会把刚点回来的停掉。
+    setTimeout(() => { if (S.seq === seq) a.stop(); }, 260);
+  }
+  act.fadeIn(0.22).play();
+  mixerActions.set(path, act);
+  S.act = act;
+  S.playing = true; $("play").textContent = "暂停";
+
+  const idx = ANIMS.find((x) => x.path === path) || {};
+  hud.textContent =
+    `${ANIM_CN[path] || path}${rate !== 1 ? `   ${rate}×` : ""}\n${path}\n` +
+    `时长 ${clip.duration.toFixed(2)}s  轨道 ${clip.tracks.length}  ` +
+    `动骨 ${idx.moving ?? "?"}  姿态 ${idx.pose ?? "?"}\n` +
+    `${S.face}${idx.rootH > 0.10 ? `   文件内水平根位移 ${idx.rootH} m，已按平台规则压平` : ""}`;
+  window.__clip = { path, dur: clip.duration, tracks: clip.tracks.length };
+  refreshBonePose();
+}
+const mixerActions = new Map();
+
+/* ---------- 清单 ---------- */
+async function loadData() {
+  const [man, index] = await Promise.all([
+    fetch(A + "MANIFEST.json").then((r) => r.json()),
+    fetch("./anim-index.json").then((r) => r.json()).catch(() => ({})),
+  ]);
+  MODELS = man.filter((e) => e.path.startsWith("models/") && e.path.endsWith(".vrm"))
+    .map((e) => ({ ...e, thumb: e.path.replace(/^models\//, "thumbs/").replace(/\.vrm$/, ".png") }));
+
+  // 排序只要"tk256 在前、shapeweld 在后"，同类按文件名——组别在 render() 里分。
+  const order = (p) => (p.startsWith("anim/sw/") ? 1 : 0);
+  ANIMS = man.filter((e) => e.path.endsWith(".vrma"))
+    .map((e) => ({ ...e, ...(index[e.path] || {}) }))
+    .sort((a, b) => order(a.path) - order(b.path) || a.path.localeCompare(b.path));
+  try {
+    const tn = await (await fetch(A + "anim/tuning.json", { cache: "no-store" })).json();
+    for (const k of Object.keys(tn)) {
+      if (!k.startsWith("_") && Number(tn[k]) > 0) RATES["anim/" + k + ".vrma"] = Number(tn[k]);
+    }
+  } catch (e) { /* 没有 tuning.json 就全按原速 */ }
+  window.__data = { models: MODELS.length, anims: ANIMS.length, rates: RATES };
+}
+
+function markOn(key) {
+  document.querySelectorAll(".it").forEach((el) => el.classList.toggle("on", el.dataset.k === key));
+}
+
+function render() {
+  const q = $("filter").value.trim().toLowerCase();
+  const box = $("list");
+  box.innerHTML = "";
+  if (tab === "model") {
+    const items = !q ? MODELS : MODELS.filter((m) =>
+      (m.path + " " + JSON.stringify(m.meta)).toLowerCase().includes(q));
+    let g = "";
+    for (const m of items) {
+      if (g !== "形象") { g = "形象"; const h = document.createElement("div");
+        h.className = "grp"; h.textContent = `形象 ${items.length} 个`; box.appendChild(h); }
+      const el = document.createElement("div");
+      el.className = "it" + (m.path === S.model ? " on" : "");
+      el.dataset.k = m.path;
+      const name = (m.meta && (m.meta.title || m.meta.name)) || m.path.split("/").pop();
+      el.innerHTML = `<img loading="lazy" src="${A}${m.thumb}" alt=""><div class="nm"><b></b><i></i></div>` +
+        `<span class="bdg ${m.spec === "VRM 1.0" ? "o" : ""}">${m.spec.replace("VRM ", "")}</span>`;
+      el.querySelector("b").textContent = name;
+      el.querySelector("i").textContent = m.path.split("/").pop();
+      el.onclick = async () => {
+        await loadModel(m);
+        if (S.lastAnim) await playAnim(S.lastAnim);
+        markOn(m.path);
+      };
+      box.appendChild(el);
+    }
+  } else {
+    const G = { "anim/sw/": "shapeweld · 进镜像", "anim/": "tk256ailab / MIT · 进镜像" };
+    const items = !q ? ANIMS : ANIMS.filter((a) =>
+      (a.path + " " + (ANIM_CN[a.path] || "")).toLowerCase().includes(q));
+    let g = "";
+    for (const a of items) {
+      const key = a.path.startsWith("anim/sw/") ? "anim/sw/" : "anim/";
+      if (key !== g) { g = key; const h = document.createElement("div");
+        h.className = "grp"; h.textContent = G[key]; box.appendChild(h); }
+      const weak = (a.moving ?? 99) < 10 && (a.pose ?? 99) < 10;
+      const still = (a.moving ?? 99) < 10 && (a.pose ?? 99) >= 10;
+      const moves = (a.rootH ?? 0) > 0.10;      // 水平根位移超过 10 cm
+      const el = document.createElement("div");
+      el.className = "it" + (a.path === S.name ? " on" : "");
+      el.dataset.k = a.path;
+      el.innerHTML = `<div class="nm"><b></b><i></i></div>` +
+        (weak ? `<span class="bdg w" title="动作幅度与姿态都很小">僵</span>`
+              : still ? `<span class="bdg" title="整段保持一个姿态，时间上几乎不变">静止姿势</span>` : "") +
+        (moves ? `<span class="bdg w" title="水平根位移 ${a.rootH} m，接进平台会带着人平移">移位</span>` : "");
+      el.querySelector("b").textContent = ANIM_CN[a.path] || a.path.split("/").pop();
+      el.querySelector("i").textContent =
+        `${a.dur ? a.dur.toFixed(2) + "s · " : ""}动${a.moving ?? "?"} 姿${a.pose ?? "?"}` +
+        (moves ? ` · 移${a.rootH}m` : "");
+      el.onclick = async () => { S.lastAnim = a.path; await playAnim(a.path); };
+      box.appendChild(el);
+    }
+  }
+  $("cnt").textContent = `${MODELS.length} 形象 · ${ANIMS.length} 动作`;
+}
+
+/* ---------- 交互 ---------- */
+document.querySelectorAll(".tab").forEach((b) => {
+  b.onclick = () => {
+    document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x === b));
+    tab = b.dataset.t; render();
+  };
+});
+$("filter").oninput = render;
+$("play").onclick = () => {
+  S.playing = !S.playing;
+  $("play").textContent = S.playing ? "暂停" : "播放";
+  if (S.mixer) S.mixer.timeScale = S.playing ? 1 : 0;
+};
+$("loop").onchange = () => {
+  S.loop = $("loop").checked;
+  if (S.act) { S.act.loop = S.loop ? THREE.LoopRepeat : THREE.LoopOnce;
+    S.act.clampWhenFinished = !S.loop; S.act.reset().play(); }
+};
+$("rate").onchange = () => { S.rate = parseFloat($("rate").value); if (S.act) S.act.timeScale = S.rate; };
+$("cycle").onchange = () => { S.cycle = $("cycle").checked; S.cycleAt = performance.now(); };
+$("bones").onchange = () => ($("bones").checked ? (clearBones(), buildBones()) : clearBones());
+$("seek").oninput = () => {
+  if (!S.act || !S.clip) return;
+  S.act.time = ($("seek").value / 1000) * S.clip.duration;
+  S.mixer.update(0);
+  S.vrm.update(0);
+};
+$("frame").onchange = () => { applyCam(); };
+$("rotl").onclick = () => { spin -= Math.PI / 6; applySpin(); };
+$("rotr").onclick = () => { spin += Math.PI / 6; applySpin(); };
+$("rot0").onclick = () => { spin = 0; applySpin(); };
+function applySpin() { if (S.vrm) S.vrm.scene.rotation.y = baseYaw + spin; }
+$("prev").onclick = () => step(-1);
+$("next").onclick = () => step(1);
+function step(d) {
+  const list = tab === "anim" ? ANIMS.map((a) => a.path) : MODELS.map((m) => m.path);
+  const cur = tab === "anim" ? S.name : S.model;
+  const i = list.indexOf(cur);
+  const nxt = list[(i + d + list.length) % list.length];
+  if (tab === "anim") { S.lastAnim = nxt; playAnim(nxt); }
+  else { loadModel(MODELS.find((m) => m.path === nxt)); }
+}
+
+addEventListener("resize", () => {
+  renderer.setSize(W(), H());
+  camera.aspect = W() / H(); camera.updateProjectionMatrix();
+});
+
+/* ---------- 主循环 ---------- */
+const clock = new THREE.Clock();
+function tick() {
+  requestAnimationFrame(tick);
+  const dt = clock.getDelta();
+  if (S.mixer && S.playing) S.mixer.update(dt);
+  // 只跑 mixer 不够：VRMA 写的是 humanoid 的 **normalized bone**，要由
+  // humanoid.update() 把它写回真实骨骼，否则轨道在走、人却停在 T-pose。
+  // vrm.update() 内部就会调 humanoid.update()，顺带驱动 lookAt 与 springBone。
+  if (S.vrm) S.vrm.update(dt);
+  if (S.clip && S.act) {
+    const dur = S.clip.duration || 1;
+    const t = S.act.time % dur;
+    $("seek").value = String(Math.round((t / dur) * 1000));
+    $("tnum").textContent = t.toFixed(2) + " / " + S.clip.duration.toFixed(2);
+  }
+  if (S.cycle && performance.now() - S.cycleAt > 4000 && tab === "anim") {
+    S.cycleAt = performance.now(); step(1);
+  }
+  renderer.render(scene, camera);
+}
+
+(async () => {
+  try {
+    await loadData();
+    render();
+    const Q = new URLSearchParams(location.search);
+    const wantModel = Q.get("model");
+    const first = (wantModel && MODELS.find((m) => m.path === wantModel || m.path.includes(wantModel)))
+      || MODELS.find((m) => m.path.includes("Sakurada_Fumiriya")) || MODELS[0];
+    await loadModel(first);
+    const wantAnim = Q.get("anim");
+    // 默认播平台上真正的待机（avatar3d 的 STATE_ANIM.idle），一进页面就是产品里的样子。
+    const anim = (wantAnim && ANIMS.find((a) => a.path === wantAnim || a.path.includes(wantAnim)))
+      || ANIMS.find((a) => a.path === "anim/sw/WeightShift.vrma") || ANIMS[0];
+    if (anim) {
+      S.lastAnim = anim.path;
+      // 只有 URL 明确带 ?anim= 才切到动作页签；否则默认停在「形象」上，
+      // 一进页面先看到 21 款形象，而不是一列动作名。
+      if (wantAnim && tab !== "anim") {
+        tab = "anim";
+        document.querySelectorAll(".tab").forEach((x) => x.classList.toggle("on", x.dataset.t === "anim"));
+      }
+      render();
+      await playAnim(anim.path);
+    }
+    tick();
+  } catch (e) {
+    hud.textContent = "初始化失败：" + (e && e.message);
+    console.error(e);
+  }
+})();
+</script>
+</body>
+</html>

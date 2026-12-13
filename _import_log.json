@@ -1,0 +1,50 @@
+[
+ {
+  "path": "models/Vivienne_updated.vrm",
+  "bytes": 14341124,
+  "sha256": "bddfedfe6d7fc9d9e8690f48ca433fdbdfeafc5aa545066d6a513fee44afcefb",
+  "author": "TronSpectra",
+  "upstream": "https://hub.vroid.com/characters?model=3307220714987258961",
+  "credit": "unnecessary"
+ },
+ {
+  "path": "models/model_14.vrm",
+  "bytes": 17393636,
+  "sha256": "71a5ace66c42a8985abfaa51171c1b93cff75c9d80f5f250e1d953ac832a95f6",
+  "author": "4tlaz",
+  "upstream": "https://hub.vroid.com/characters?model=1138419503035836298",
+  "credit": "necessary"
+ },
+ {
+  "path": "models/Elaina_updated.vrm",
+  "bytes": 15571236,
+  "sha256": "38b2522cbf73c2767e55f3dead01dbf6024ed2b90670a7cbd2e34e057a714ac3",
+  "author": "TronSpectra",
+  "upstream": "https://hub.vroid.com/characters?model=2531412225150499661",
+  "credit": "unnecessary"
+ },
+ {
+  "path": "models/Madame_TIFF.vrm",
+  "bytes": 17298964,
+  "sha256": "7beb4330c837396cbc3ca31b627ca7570982e1b4eedc2b6b042517a0d83979d4",
+  "author": "TronSpectra",
+  "upstream": "https://hub.vroid.com/characters?model=8774436066580901785",
+  "credit": "unnecessary"
+ },
+ {
+  "path": "models/Savi_combat_uniform.vrm",
+  "bytes": 20558044,
+  "sha256": "cefc2ed4e31346b9912a88d777f9624c3067c09292b6fc9865abdec80cd9a5af",
+  "author": "白い白米",
+  "upstream": "https://hub.vroid.com/characters?model=5157455631028632402",
+  "credit": "unnecessary"
+ },
+ {
+  "path": "models/Saheka.vrm",
+  "bytes": 16108548,
+  "sha256": "2261f8845c15b8bd0a4a3d32b5b895faa05217967513ba7fd11201bba497e7b3",
+  "author": "digital_K",
+  "upstream": "https://hub.vroid.com/characters?model=3783809113725899637",
+  "credit": "unnecessary"
+ }
+]
