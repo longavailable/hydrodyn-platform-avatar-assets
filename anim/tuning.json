@@ -1,5 +1,6 @@
 {
   "_note": "动作播放速率（timeScale）。1 = 原速，>1 变快。平台与 preview 读同一份，调速度不用改代码。键名 = anim/ 下的相对路径去 .vrma。",
-  "_why": "sw/Clap2 原速 4.96s 一轮，观感太慢（一轮只拍两下）；1.5× → 3.3s。Clapping（tk256 那条）已按需求删除。",
-  "sw/Clap2": 1.5
+  "_why": "sw/Clap2 原速 4.96s 一轮，观感太慢（一轮只拍两下）；1.5× → 3.3s。Clapping（tk256 那条）已按需求删除。sw/ShakeNo 摇头原速偏快，0.65× 看得清。",
+  "sw/Clap2": 1.5,
+  "sw/ShakeNo": 0.65
 }

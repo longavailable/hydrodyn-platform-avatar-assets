@@ -539,6 +539,51 @@
   ],
   "tracks": 53
  },
+ "anim/sw/BackflipSide.vrma": {
+  "bytes": 71564,
+  "dur": 2.167,
+  "moving": 42,
+  "pose": 29,
+  "rootH": 0.321,
+  "rootV": 0.833,
+  "top": [
+   [
+    173.9,
+    "hips"
+   ],
+   [
+    98.5,
+    "leftLowerLeg"
+   ],
+   [
+    92.8,
+    "leftUpperLeg"
+   ],
+   [
+    88.9,
+    "rightUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    133.3,
+    "hips"
+   ],
+   [
+    64.1,
+    "rightUpperArm"
+   ],
+   [
+    62.9,
+    "leftUpperArm"
+   ],
+   [
+    37.6,
+    "leftLowerArm"
+   ]
+  ],
+  "tracks": 53
+ },
  "anim/sw/Bashful.vrma": {
   "bytes": 296368,
   "dur": 11.0,
@@ -1124,6 +1169,51 @@
   ],
   "tracks": 53
  },
+ "anim/sw/RunFlipSide.vrma": {
+  "bytes": 73268,
+  "dur": 2.233,
+  "moving": 42,
+  "pose": 36,
+  "rootH": 1.806,
+  "rootV": 1.217,
+  "top": [
+   [
+    177.4,
+    "hips"
+   ],
+   [
+    95.7,
+    "leftLowerLeg"
+   ],
+   [
+    93.2,
+    "leftHand"
+   ],
+   [
+    91.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "topPose": [
+   [
+    100.0,
+    "leftLowerLeg"
+   ],
+   [
+    96.1,
+    "rightLittleProximal"
+   ],
+   [
+    94.7,
+    "leftLowerArm"
+   ],
+   [
+    92.4,
+    "rightLittleIntermediate"
+   ]
+  ],
+  "tracks": 53
+ },
  "anim/sw/Salute.vrma": {
   "bytes": 117416,
   "dur": 4.958,
@@ -1480,6 +1570,186 @@
    [
     43.5,
     "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WalkFix.vrma": {
+  "bytes": 46068,
+  "dur": 1.167,
+  "moving": 46,
+  "pose": 39,
+  "rootH": 0.056,
+  "rootV": 0.046,
+  "top": [
+   [
+    52.0,
+    "rightToes"
+   ],
+   [
+    51.3,
+    "leftLowerLeg"
+   ],
+   [
+    45.1,
+    "leftToes"
+   ],
+   [
+    41.4,
+    "leftUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    60.0,
+    "leftUpperArm"
+   ],
+   [
+    58.6,
+    "rightUpperArm"
+   ],
+   [
+    53.5,
+    "leftLowerLeg"
+   ],
+   [
+    43.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WalkFixLite.vrma": {
+  "bytes": 46068,
+  "dur": 1.167,
+  "moving": 46,
+  "pose": 39,
+  "rootH": 0.056,
+  "rootV": 0.046,
+  "top": [
+   [
+    52.0,
+    "rightToes"
+   ],
+   [
+    51.3,
+    "leftLowerLeg"
+   ],
+   [
+    45.1,
+    "leftToes"
+   ],
+   [
+    41.4,
+    "leftUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    60.0,
+    "leftUpperArm"
+   ],
+   [
+    58.6,
+    "rightUpperArm"
+   ],
+   [
+    53.5,
+    "leftLowerLeg"
+   ],
+   [
+    43.5,
+    "rightLittleProximal"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WalkFixLiteSide.vrma": {
+  "bytes": 46068,
+  "dur": 1.167,
+  "moving": 46,
+  "pose": 40,
+  "rootH": 0.056,
+  "rootV": 0.046,
+  "top": [
+   [
+    52.0,
+    "rightToes"
+   ],
+   [
+    51.3,
+    "leftLowerLeg"
+   ],
+   [
+    45.1,
+    "leftToes"
+   ],
+   [
+    41.4,
+    "leftUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    86.8,
+    "hips"
+   ],
+   [
+    60.0,
+    "leftUpperArm"
+   ],
+   [
+    58.6,
+    "rightUpperArm"
+   ],
+   [
+    53.5,
+    "leftLowerLeg"
+   ]
+  ],
+  "tracks": 53
+ },
+ "anim/sw/WalkFixSide.vrma": {
+  "bytes": 46068,
+  "dur": 1.167,
+  "moving": 46,
+  "pose": 40,
+  "rootH": 0.056,
+  "rootV": 0.046,
+  "top": [
+   [
+    52.0,
+    "rightToes"
+   ],
+   [
+    51.3,
+    "leftLowerLeg"
+   ],
+   [
+    45.1,
+    "leftToes"
+   ],
+   [
+    41.4,
+    "leftUpperLeg"
+   ]
+  ],
+  "topPose": [
+   [
+    86.8,
+    "hips"
+   ],
+   [
+    60.0,
+    "leftUpperArm"
+   ],
+   [
+    58.6,
+    "rightUpperArm"
+   ],
+   [
+    53.5,
+    "leftLowerLeg"
    ]
   ],
   "tracks": 53

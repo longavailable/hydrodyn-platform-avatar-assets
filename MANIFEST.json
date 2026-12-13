@@ -1,25 +1,390 @@
 [
   {
-    "path": "models/character_sailor.vrm",
-    "bytes": 18013268,
-    "sha256": "6f7bd88c229e5eb5b4a789fb79bc8072d701cbe7a113f8cdc64c28e8032d7868",
-    "generator": "UniGLTF-1.28",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "おんなのこ１ロング",
-      "author": "",
-      "contactInformation": "",
-      "reference": "",
-      "version": "",
-      "licenseName": "CC0",
-      "otherLicenseUrl": "",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
+    "path": "anim/Angry.vrma",
+    "bytes": 118448,
+    "sha256": "c86379b1f5c49326becd94008bd2af1ca8e68e13cddd5088b7e1c7c1e2b97260",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Blush.vrma",
+    "bytes": 118448,
+    "sha256": "9057f93fe8add98c781955ebc0df686bec79dbb90cc6351b092a3a4fea8e8edf",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Goodbye.vrma",
+    "bytes": 118448,
+    "sha256": "6a162b83a0b9b8c1d6ee5c05adf71ccb16f012286bab1dd3b1d69f5a1d3c9fbe",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Jump.vrma",
+    "bytes": 118448,
+    "sha256": "844e47e6f9a1166edcf2c9ce30be50405e693f59da1cf4be88ecadd6ffda667a",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/LookAround.vrma",
+    "bytes": 118448,
+    "sha256": "cf5c51bf07845b29c8f664cea6cf694f05f0d51fbf41a716414b656db72e411f",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Relax.vrma",
+    "bytes": 118448,
+    "sha256": "7de5b0a0e8099d0fa2b6dbdb9e04ee490a77543aa6b1be35bada146bdf43f289",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Sad.vrma",
+    "bytes": 118448,
+    "sha256": "0e2b2f4c13125ed8ad8cf4ed95109949e86ab78b5cbf393be8cefb630a5cf304",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Sleepy.vrma",
+    "bytes": 118448,
+    "sha256": "42b6c81721235d0697c97dbde62e15e7c3bf91d5267205920a9bb150cc19a51f",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Surprised.vrma",
+    "bytes": 118448,
+    "sha256": "04d867433f772d660bf08bdd6057715a0f41f8d0b2365d7285eec88fc19843d9",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/Thinking.vrma",
+    "bytes": 118448,
+    "sha256": "0c52edd6e97bd6da23ac1f6c386b6c51bead3be4193c01ca08b39696fb3944f5",
+    "generator": "UniGLTF-2.51.0",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/ArmsCrossed.vrma",
+    "bytes": 117428,
+    "sha256": "9f9814ea51fb22da783f297758a093a6ae0270cfb9e89ab9083bb4748b7e3d30",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Backflip.vrma",
+    "bytes": 71564,
+    "sha256": "9014c648cb996390da027f66c471bc2e1dd486502150e7f8319db3b6687b8dab",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/BackflipSide.vrma",
+    "bytes": 71564,
+    "sha256": "9acf95c37a9af9f767b034c3e229bdf6cce0eadec13835baf8fd5a0a92629ae3",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Bashful.vrma",
+    "bytes": 296368,
+    "sha256": "0c1bb20d2bf7d61abc01ffc0b68b5ce4a56b852d97f1ae1125d9abafef6b1add",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Bow.vrma",
+    "bytes": 117412,
+    "sha256": "0a30f2d648ab46c49e8a130130690c1c57c43fbcac9cd825caba76e052305e29",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Breakdance.vrma",
+    "bytes": 80056,
+    "sha256": "382766946f5283a7ffd03334cfe29fe53433a53ee2fa148bb40059aadbf85d34",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Catwalk.vrma",
+    "bytes": 270932,
+    "sha256": "84a886cee3e8b80e8cd79f2ee440a72f02da0e72fbee9de5f8d944c5e8c89d08",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Clap2.vrma",
+    "bytes": 117416,
+    "sha256": "3bcc38765318fcf61fc34dfba4e9344ce1ec3a5fe6652c03b39e787386c60f56",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Disco.vrma",
+    "bytes": 178496,
+    "sha256": "a602db0502c19c1945dc03cd56af73bd4b947864647ff111104b6347021fda2c",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Facepalm.vrma",
+    "bytes": 117420,
+    "sha256": "4efd7974c40f2f196cd29dd4933b7de294336658518e7f1dd3588e9cbf100722",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Happy.vrma",
+    "bytes": 270924,
+    "sha256": "2b1eff3bf3d30eab55bbe2f11136a6b31e05702e804e51aebc0dafd26b99eb25",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/HappyIdle.vrma",
+    "bytes": 91080,
+    "sha256": "4f1ae1dde447a26de6228955b28b71bff628f87365b8c2ca26822854d998ce65",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/HipHop.vrma",
+    "bytes": 178500,
+    "sha256": "dd02c4550222d7911f02d426e416f4d84ce82ec3616c7298ff9555ee3a60ff28",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Idle.vrma",
+    "bytes": 303188,
+    "sha256": "c760379224357ab2b987f08875175891805eddf4f088d402934ab89067cca1cc",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/NodYes.vrma",
+    "bytes": 117416,
+    "sha256": "e4ab56fafa56eecd13db9715a9b0af7a7a069fc8178bc7188960feceafe9af89",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/RunFlip.vrma",
+    "bytes": 73268,
+    "sha256": "de72c5b3ceb228afa5b266838e59f468ea48b99baa1b0dcf0363bf61232ac978",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/RunFlipSide.vrma",
+    "bytes": 73268,
+    "sha256": "2c69602b11884df2fd829f2b5bf17a961780c4ded4c4dac7a51c65adef17ba5c",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Salute.vrma",
+    "bytes": 117416,
+    "sha256": "70264c2e70f0109cb7177441dcaa23aa21b1586e5d7f6f146e9b076e43d32e04",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Samba.vrma",
+    "bytes": 566116,
+    "sha256": "3433ab7de8404136672acebfa02d5e5f3a21a827f016f635cedc0f7901a93895",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/ShakeNo.vrma",
+    "bytes": 117420,
+    "sha256": "276367b5b68d12ba7474abaabcac6ec6322438bcf91276908250f047f608264b",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Shrug.vrma",
+    "bytes": 117416,
+    "sha256": "292fd01f785bb32bd93f6a0eaf68eb4733d950b16a4adc466c75506d53bb5936",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Surprised2.vrma",
+    "bytes": 117420,
+    "sha256": "095771e60a1f2ceadd008b67c409ec9d8337deb45d5e7ac796bbf3016ea90ed1",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Thinking2.vrma",
+    "bytes": 117420,
+    "sha256": "b102d8588dd4256d91c18984047eb6016b6f59ec1470f649d92b840a900cb35d",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Uprock.vrma",
+    "bytes": 74960,
+    "sha256": "6bf855abc9937895e9cc8d70ac6b23bdfddaf9f3b4b121dfa569f76fa7e2a42d",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Walk.vrma",
+    "bytes": 46068,
+    "sha256": "05392c4eddd6da2cced3a996e867c306e3400d7d953583de30f2b95cee20bb77",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WalkFix.vrma",
+    "bytes": 46068,
+    "sha256": "9e93ae9e2633b190f222c5496de126106b8ba40f4b6879e75cbe0f7a4a574ded",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WalkFixLite.vrma",
+    "bytes": 46068,
+    "sha256": "e039af50ddbb0f4c4d3a916bc70ade750be50f9c722af8392f5b541a32fb7c12",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WalkFixLiteSide.vrma",
+    "bytes": 46068,
+    "sha256": "8557ed329ce1e9c8c6ab5ecbc8d8fbb9676dcb5a6e7b31c2aa479e03209e3f23",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WalkFixSide.vrma",
+    "bytes": 46068,
+    "sha256": "8023c73a96afffd9ef67d3a23b53f513ae3fe424175b4945d3048c0bc262cd54",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/Wave.vrma",
+    "bytes": 117416,
+    "sha256": "933d123f8664753e458798c4a3ebba99f056f413d90e9b66ca3368d9293587e9",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WaveBoth.vrma",
+    "bytes": 117424,
+    "sha256": "26e2c8e861aafe3e3bb8f5c42bdb39ec0f4ea39586fc5a1f07f4f328f69b1035",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WaveDance.vrma",
+    "bytes": 457520,
+    "sha256": "3c764aee738446a14d92d1674c9d119184123c472df84807b74004057bce5e1a",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
+  },
+  {
+    "path": "anim/sw/WeightShift.vrma",
+    "bytes": 117428,
+    "sha256": "701110bbbf917b1f8ca19a8a9bb4a472a76272201e33d130766489d6bc67d495",
+    "generator": "Shapeweld",
+    "spec": "",
+    "meta": {},
+    "animations": 1
   },
   {
     "path": "models/Elaina_updated.vrm",
@@ -67,202 +432,6 @@
       "creditNotation": "unnecessary",
       "allowRedistribution": true,
       "modification": "allowModificationRedistribution"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/model_14.vrm",
-    "bytes": 17393636,
-    "sha256": "71a5ace66c42a8985abfaa51171c1b93cff75c9d80f5f250e1d953ac832a95f6",
-    "generator": "UniGLTF-2.44.0",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "model 14",
-      "author": "4tlaz",
-      "contactInformation": "https://x.com/Atlas_akito",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=necessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
-      "otherPermissionUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=necessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-business-female-04.vrm",
-    "bytes": 7690392,
-    "sha256": "ce00582594047eae957f037e1178be26fe5999103f06818062819d03c86a2d87",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Business Female 04",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-business-male-01.vrm",
-    "bytes": 8241964,
-    "sha256": "937af826a225c393bfb7877c3a6913b8b32c5d4848bf65fdd1a63e840afeabba",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Business Male 01",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-business-male-02.vrm",
-    "bytes": 10102748,
-    "sha256": "430837229e8cc8f99f3381f45b5bb22bc56fe7a11eed2eb21b56e1b6e6d9bd97",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Business Male 02",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-business-male-03.vrm",
-    "bytes": 12198748,
-    "sha256": "98df9cacf18e4a50cff258feeb928d04bdabad34bbc16cf2e6c24c2df77ec187",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Business Male 03",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-business-male-06.vrm",
-    "bytes": 6186260,
-    "sha256": "2d679e477dc8dae30cffc653b51fcf98c8cda3323f4b784c8ba82dee94a78765",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Business Male 06",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-female-adult-02.vrm",
-    "bytes": 9532048,
-    "sha256": "8d35b4cff28aaf488636d080d58a765ec6c92f5c40acc5edf06bd6ed3ae1574c",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Female Adult 02",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-male-adult-07.vrm",
-    "bytes": 10871932,
-    "sha256": "1c69d83e95d4cf8c647f8c96723059925050d85ac236664fb4dc30b5795e9567",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Male Adult 07",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
-    },
-    "animations": 0
-  },
-  {
-    "path": "models/rocketbox-male-adult-08.vrm",
-    "bytes": 11554488,
-    "sha256": "fdddea25ba0fe6582b3fff2a3183362a055afd24b22f4e153ea22f49f9205a0b",
-    "generator": "Khronos glTF Blender I/O v4.5.51",
-    "spec": "VRM 0.x",
-    "meta": {
-      "title": "Male Adult 08",
-      "author": "Microsoft Rocketbox",
-      "contactInformation": "",
-      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
-      "version": "0.1",
-      "licenseName": "Other",
-      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
-      "otherPermissionUrl": "",
-      "allowedUserName": "Everyone",
-      "violentUssageName": "Allow",
-      "sexualUssageName": "Allow",
-      "commercialUssageName": "Allow"
     },
     "animations": 0
   },
@@ -468,342 +637,222 @@
     "animations": 0
   },
   {
-    "path": "anim/Angry.vrma",
-    "bytes": 118448,
-    "sha256": "c86379b1f5c49326becd94008bd2af1ca8e68e13cddd5088b7e1c7c1e2b97260",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/character_sailor.vrm",
+    "bytes": 18013268,
+    "sha256": "6f7bd88c229e5eb5b4a789fb79bc8072d701cbe7a113f8cdc64c28e8032d7868",
+    "generator": "UniGLTF-1.28",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "おんなのこ１ロング",
+      "author": "",
+      "contactInformation": "",
+      "reference": "",
+      "version": "",
+      "licenseName": "CC0",
+      "otherLicenseUrl": "",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Blush.vrma",
-    "bytes": 118448,
-    "sha256": "9057f93fe8add98c781955ebc0df686bec79dbb90cc6351b092a3a4fea8e8edf",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/model_14.vrm",
+    "bytes": 17393636,
+    "sha256": "71a5ace66c42a8985abfaa51171c1b93cff75c9d80f5f250e1d953ac832a95f6",
+    "generator": "UniGLTF-2.44.0",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "model 14",
+      "author": "4tlaz",
+      "contactInformation": "https://x.com/Atlas_akito",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=necessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
+      "otherPermissionUrl": "https://hub.vroid.com/license?allowed_to_use_user=everyone&characterization_allowed_user=everyone&corporate_commercial_use=allow&credit=necessary&modification=allow&personal_commercial_use=profit&redistribution=allow&sexual_expression=allow&version=1&violent_expression=allow",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Goodbye.vrma",
-    "bytes": 118448,
-    "sha256": "6a162b83a0b9b8c1d6ee5c05adf71ccb16f012286bab1dd3b1d69f5a1d3c9fbe",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-business-female-04.vrm",
+    "bytes": 7690392,
+    "sha256": "ce00582594047eae957f037e1178be26fe5999103f06818062819d03c86a2d87",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Business Female 04",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Jump.vrma",
-    "bytes": 118448,
-    "sha256": "844e47e6f9a1166edcf2c9ce30be50405e693f59da1cf4be88ecadd6ffda667a",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-business-male-01.vrm",
+    "bytes": 8241964,
+    "sha256": "937af826a225c393bfb7877c3a6913b8b32c5d4848bf65fdd1a63e840afeabba",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Business Male 01",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/LookAround.vrma",
-    "bytes": 118448,
-    "sha256": "cf5c51bf07845b29c8f664cea6cf694f05f0d51fbf41a716414b656db72e411f",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-business-male-02.vrm",
+    "bytes": 10102748,
+    "sha256": "430837229e8cc8f99f3381f45b5bb22bc56fe7a11eed2eb21b56e1b6e6d9bd97",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Business Male 02",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Relax.vrma",
-    "bytes": 118448,
-    "sha256": "7de5b0a0e8099d0fa2b6dbdb9e04ee490a77543aa6b1be35bada146bdf43f289",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-business-male-03.vrm",
+    "bytes": 12198748,
+    "sha256": "98df9cacf18e4a50cff258feeb928d04bdabad34bbc16cf2e6c24c2df77ec187",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Business Male 03",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Sad.vrma",
-    "bytes": 118448,
-    "sha256": "0e2b2f4c13125ed8ad8cf4ed95109949e86ab78b5cbf393be8cefb630a5cf304",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-business-male-06.vrm",
+    "bytes": 6186260,
+    "sha256": "2d679e477dc8dae30cffc653b51fcf98c8cda3323f4b784c8ba82dee94a78765",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Business Male 06",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Sleepy.vrma",
-    "bytes": 118448,
-    "sha256": "42b6c81721235d0697c97dbde62e15e7c3bf91d5267205920a9bb150cc19a51f",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-female-adult-02.vrm",
+    "bytes": 9532048,
+    "sha256": "8d35b4cff28aaf488636d080d58a765ec6c92f5c40acc5edf06bd6ed3ae1574c",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Female Adult 02",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/Surprised.vrma",
-    "bytes": 118448,
-    "sha256": "04d867433f772d660bf08bdd6057715a0f41f8d0b2365d7285eec88fc19843d9",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
+    "path": "models/rocketbox-male-adult-07.vrm",
+    "bytes": 10871932,
+    "sha256": "1c69d83e95d4cf8c647f8c96723059925050d85ac236664fb4dc30b5795e9567",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Male Adult 07",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
-    "path": "anim/sw/ArmsCrossed.vrma",
-    "bytes": 117428,
-    "sha256": "9f9814ea51fb22da783f297758a093a6ae0270cfb9e89ab9083bb4748b7e3d30",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Backflip.vrma",
-    "bytes": 71564,
-    "sha256": "9014c648cb996390da027f66c471bc2e1dd486502150e7f8319db3b6687b8dab",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Bashful.vrma",
-    "bytes": 296368,
-    "sha256": "0c1bb20d2bf7d61abc01ffc0b68b5ce4a56b852d97f1ae1125d9abafef6b1add",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Bow.vrma",
-    "bytes": 117412,
-    "sha256": "0a30f2d648ab46c49e8a130130690c1c57c43fbcac9cd825caba76e052305e29",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Breakdance.vrma",
-    "bytes": 80056,
-    "sha256": "382766946f5283a7ffd03334cfe29fe53433a53ee2fa148bb40059aadbf85d34",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Catwalk.vrma",
-    "bytes": 270932,
-    "sha256": "84a886cee3e8b80e8cd79f2ee440a72f02da0e72fbee9de5f8d944c5e8c89d08",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Clap2.vrma",
-    "bytes": 117416,
-    "sha256": "3bcc38765318fcf61fc34dfba4e9344ce1ec3a5fe6652c03b39e787386c60f56",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Disco.vrma",
-    "bytes": 178496,
-    "sha256": "a602db0502c19c1945dc03cd56af73bd4b947864647ff111104b6347021fda2c",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Facepalm.vrma",
-    "bytes": 117420,
-    "sha256": "4efd7974c40f2f196cd29dd4933b7de294336658518e7f1dd3588e9cbf100722",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Happy.vrma",
-    "bytes": 270924,
-    "sha256": "2b1eff3bf3d30eab55bbe2f11136a6b31e05702e804e51aebc0dafd26b99eb25",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/HappyIdle.vrma",
-    "bytes": 91080,
-    "sha256": "4f1ae1dde447a26de6228955b28b71bff628f87365b8c2ca26822854d998ce65",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/HipHop.vrma",
-    "bytes": 178500,
-    "sha256": "dd02c4550222d7911f02d426e416f4d84ce82ec3616c7298ff9555ee3a60ff28",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Idle.vrma",
-    "bytes": 303188,
-    "sha256": "c760379224357ab2b987f08875175891805eddf4f088d402934ab89067cca1cc",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/NodYes.vrma",
-    "bytes": 117416,
-    "sha256": "e4ab56fafa56eecd13db9715a9b0af7a7a069fc8178bc7188960feceafe9af89",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/RunFlip.vrma",
-    "bytes": 73268,
-    "sha256": "de72c5b3ceb228afa5b266838e59f468ea48b99baa1b0dcf0363bf61232ac978",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Salute.vrma",
-    "bytes": 117416,
-    "sha256": "70264c2e70f0109cb7177441dcaa23aa21b1586e5d7f6f146e9b076e43d32e04",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Samba.vrma",
-    "bytes": 566116,
-    "sha256": "3433ab7de8404136672acebfa02d5e5f3a21a827f016f635cedc0f7901a93895",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/ShakeNo.vrma",
-    "bytes": 117420,
-    "sha256": "276367b5b68d12ba7474abaabcac6ec6322438bcf91276908250f047f608264b",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Shrug.vrma",
-    "bytes": 117416,
-    "sha256": "292fd01f785bb32bd93f6a0eaf68eb4733d950b16a4adc466c75506d53bb5936",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Surprised2.vrma",
-    "bytes": 117420,
-    "sha256": "095771e60a1f2ceadd008b67c409ec9d8337deb45d5e7ac796bbf3016ea90ed1",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Thinking2.vrma",
-    "bytes": 117420,
-    "sha256": "b102d8588dd4256d91c18984047eb6016b6f59ec1470f649d92b840a900cb35d",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Uprock.vrma",
-    "bytes": 74960,
-    "sha256": "6bf855abc9937895e9cc8d70ac6b23bdfddaf9f3b4b121dfa569f76fa7e2a42d",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Walk.vrma",
-    "bytes": 46068,
-    "sha256": "05392c4eddd6da2cced3a996e867c306e3400d7d953583de30f2b95cee20bb77",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/Wave.vrma",
-    "bytes": 117416,
-    "sha256": "933d123f8664753e458798c4a3ebba99f056f413d90e9b66ca3368d9293587e9",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/WaveBoth.vrma",
-    "bytes": 117424,
-    "sha256": "26e2c8e861aafe3e3bb8f5c42bdb39ec0f4ea39586fc5a1f07f4f328f69b1035",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/WaveDance.vrma",
-    "bytes": 457520,
-    "sha256": "3c764aee738446a14d92d1674c9d119184123c472df84807b74004057bce5e1a",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/sw/WeightShift.vrma",
-    "bytes": 117428,
-    "sha256": "701110bbbf917b1f8ca19a8a9bb4a472a76272201e33d130766489d6bc67d495",
-    "generator": "Shapeweld",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "anim/Thinking.vrma",
-    "bytes": 118448,
-    "sha256": "0c52edd6e97bd6da23ac1f6c386b6c51bead3be4193c01ca08b39696fb3944f5",
-    "generator": "UniGLTF-2.51.0",
-    "spec": "",
-    "meta": {},
-    "animations": 1
-  },
-  {
-    "path": "thumbs/character_sailor.png",
-    "bytes": 42838,
-    "sha256": "d4d607c3aca08229cd7d2e33d18a9061482324435f220ac7a345742e2a65115f"
+    "path": "models/rocketbox-male-adult-08.vrm",
+    "bytes": 11554488,
+    "sha256": "fdddea25ba0fe6582b3fff2a3183362a055afd24b22f4e153ea22f49f9205a0b",
+    "generator": "Khronos glTF Blender I/O v4.5.51",
+    "spec": "VRM 0.x",
+    "meta": {
+      "title": "Male Adult 08",
+      "author": "Microsoft Rocketbox",
+      "contactInformation": "",
+      "reference": "Microsoft Rocketbox avatar library, MIT License, Copyright (c) 2020 Microsoft. Converted to VRM 0.x by shapeweld.com; the original FBX and textures are in the library's repository.",
+      "version": "0.1",
+      "licenseName": "Other",
+      "otherLicenseUrl": "https://github.com/microsoft/Microsoft-Rocketbox/blob/master/LICENSE.md",
+      "otherPermissionUrl": "",
+      "allowedUserName": "Everyone",
+      "violentUssageName": "Allow",
+      "sexualUssageName": "Allow",
+      "commercialUssageName": "Allow"
+    },
+    "animations": 0
   },
   {
     "path": "thumbs/Elaina_updated.png",
@@ -814,51 +863,6 @@
     "path": "thumbs/Madame_TIFF.png",
     "bytes": 47245,
     "sha256": "3563999074fbe841ee15f28339d6823846b3d98900e2d671cda60406b272ac95"
-  },
-  {
-    "path": "thumbs/model_14.png",
-    "bytes": 41381,
-    "sha256": "4e813b27ed079704015eefed893a24311d0f4022bbeeb3f85a261cbc5c772c12"
-  },
-  {
-    "path": "thumbs/rocketbox-business-female-04.png",
-    "bytes": 37321,
-    "sha256": "53ba998859981893d8c25a2e886b708e7c9a1083454b5a236be11ca419bf628c"
-  },
-  {
-    "path": "thumbs/rocketbox-business-male-01.png",
-    "bytes": 35346,
-    "sha256": "19319e3aef5f05553c99fac936511d7cb2929b912bdb272fbd94bbffde85b966"
-  },
-  {
-    "path": "thumbs/rocketbox-business-male-02.png",
-    "bytes": 44672,
-    "sha256": "d08f12d1f90ce8195a5765fb3a772d333d326efb94e94e212e7852b895a23311"
-  },
-  {
-    "path": "thumbs/rocketbox-business-male-03.png",
-    "bytes": 39301,
-    "sha256": "604ba2f731c04a5fb0c6f414a94e759704ebe972820d6c5b619eb282082705cd"
-  },
-  {
-    "path": "thumbs/rocketbox-business-male-06.png",
-    "bytes": 43861,
-    "sha256": "6f0adddf4e5a3847b600d32d079fba90749004e3236475fbf73334d1ef4e7ee1"
-  },
-  {
-    "path": "thumbs/rocketbox-female-adult-02.png",
-    "bytes": 48128,
-    "sha256": "b933a46a7c82559b9f2d61bf5261ecc6f2c2b70c9cd1298391f204a1f077a9fa"
-  },
-  {
-    "path": "thumbs/rocketbox-male-adult-07.png",
-    "bytes": 51447,
-    "sha256": "f588f50090d8ecbc105de4e17d9c02de1fcfa98a87916f88f5ba7e033844f097"
-  },
-  {
-    "path": "thumbs/rocketbox-male-adult-08.png",
-    "bytes": 48929,
-    "sha256": "a5ecaef2fa132c0bb08f21e9c42795d436feeaa18df63845f1216426af36f3a5"
   },
   {
     "path": "thumbs/Saheka.png",
@@ -904,6 +908,56 @@
     "path": "thumbs/Vivienne_updated.png",
     "bytes": 33596,
     "sha256": "c0d0f6d25704e203788624749a086e17e68c552a718d595bccd8907a4f3517b2"
+  },
+  {
+    "path": "thumbs/character_sailor.png",
+    "bytes": 42838,
+    "sha256": "d4d607c3aca08229cd7d2e33d18a9061482324435f220ac7a345742e2a65115f"
+  },
+  {
+    "path": "thumbs/model_14.png",
+    "bytes": 41381,
+    "sha256": "4e813b27ed079704015eefed893a24311d0f4022bbeeb3f85a261cbc5c772c12"
+  },
+  {
+    "path": "thumbs/rocketbox-business-female-04.png",
+    "bytes": 37321,
+    "sha256": "53ba998859981893d8c25a2e886b708e7c9a1083454b5a236be11ca419bf628c"
+  },
+  {
+    "path": "thumbs/rocketbox-business-male-01.png",
+    "bytes": 35346,
+    "sha256": "19319e3aef5f05553c99fac936511d7cb2929b912bdb272fbd94bbffde85b966"
+  },
+  {
+    "path": "thumbs/rocketbox-business-male-02.png",
+    "bytes": 44672,
+    "sha256": "d08f12d1f90ce8195a5765fb3a772d333d326efb94e94e212e7852b895a23311"
+  },
+  {
+    "path": "thumbs/rocketbox-business-male-03.png",
+    "bytes": 39301,
+    "sha256": "604ba2f731c04a5fb0c6f414a94e759704ebe972820d6c5b619eb282082705cd"
+  },
+  {
+    "path": "thumbs/rocketbox-business-male-06.png",
+    "bytes": 43861,
+    "sha256": "6f0adddf4e5a3847b600d32d079fba90749004e3236475fbf73334d1ef4e7ee1"
+  },
+  {
+    "path": "thumbs/rocketbox-female-adult-02.png",
+    "bytes": 48128,
+    "sha256": "b933a46a7c82559b9f2d61bf5261ecc6f2c2b70c9cd1298391f204a1f077a9fa"
+  },
+  {
+    "path": "thumbs/rocketbox-male-adult-07.png",
+    "bytes": 51447,
+    "sha256": "f588f50090d8ecbc105de4e17d9c02de1fcfa98a87916f88f5ba7e033844f097"
+  },
+  {
+    "path": "thumbs/rocketbox-male-adult-08.png",
+    "bytes": 48929,
+    "sha256": "a5ecaef2fa132c0bb08f21e9c42795d436feeaa18df63845f1216426af36f3a5"
   },
   {
     "path": "unused/avatar.vrm",

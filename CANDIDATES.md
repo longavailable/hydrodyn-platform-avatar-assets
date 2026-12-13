@@ -84,5 +84,5 @@ curl -H "X-Api-Version: 11" -H "Accept: application/json" \
 ⚠️ 这 5 个**没有入库**：它们属于 VRoid/pixiv 的服务内容，没有可商用/可再分发的
 许可声明。本仓动作库只用 `anim/*.vrma`（tk256ailab/vrm-viewer，MIT）。
 
-新形象接进平台后**自动共享现有 37 个动作**（MIT 10 + Shapeweld 27，走 humanoid
+新形象接进平台后**自动共享现有 43 个动作**（MIT 10 + Shapeweld 27 + 派生变体 6，走 humanoid
 骨骼映射，与形象无关），不需要从形象里"提取"动作。

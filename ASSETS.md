@@ -33,12 +33,13 @@
 | ③ VRoid Hub（6 款） | `Madame_TIFF` `Elaina_updated` `Vivienne_updated` `model_14` `Saheka` `Savi_combat_uniform` | hub.vroid.com 各模型页（作者与判定见 `CANDIDATES.md`） | 企业商用 + 可再分发 + 可改（API 的 `vrm_meta`/`license`） | 逐项见 `MANIFEST.json` |
 | ④ Microsoft Rocketbox（8 款） | `rocketbox-business-male-0{1,2,3,6}` `rocketbox-business-female-04` `rocketbox-female-adult-02` `rocketbox-male-adult-0{7,8}` | [microsoft/Microsoft-Rocketbox](https://github.com/microsoft/Microsoft-Rocketbox)（VRM 转换件取自 shapeweld） | **MIT**，`Copyright (c) 2020 Microsoft` | `licenseName=Other` + `otherLicenseUrl` 指向 Rocketbox 的 LICENSE.md |
 
-### 动作 · 两批（共 37 个，全部进镜像）
+### 动作 · 三批（共 43 个，全部进镜像）
 
 | 批次 | 文件 | 许可 | 说明 |
 |---|---|---|---|
 | ① MIT 动作（10 个） | `anim/{Angry,Blush,Goodbye,Jump,LookAround,Relax,Sad,Sleepy,Surprised,Thinking}.vrma` | MIT（仓库） | VRMA 规范不带 license 字段，依据只有仓库许可 |
-| ② Shapeweld（27 个） | `anim/sw/*.vrma` | 站点条款第 7 条（商用、不得转售动作本身） | 详见 `MOTIONS-SW.md`；⚠️ 上游疑为 Mixamo，血缘已在该文件写明 |
+| ② Shapeweld（27 个） | `anim/sw/*.vrma`（不含下方 6 个派生） | 站点条款第 7 条（商用、不得转售动作本身） | 详见 `MOTIONS-SW.md`；⚠️ 上游疑为 Mixamo，血缘已在该文件写明 |
+| ③ 派生变体（6 个） | `anim/sw/{WalkFix,WalkFixSide,WalkFixLite,WalkFixLiteSide,BackflipSide,RunFlipSide}.vrma` | 继承自来源动作（① / ②） | 由 `tools/derive_variants.py` 对原文件做骨骼旋转派生，未引入新素材；走路按逐帧量出的左右不对称偏移分别修正（左 +7° / 右 -3°），三个侧面变体 hips 绕 Y 转 -90° 面朝左（形象在右下角，朝左=朝画面中心） |
 
 ---
 
@@ -126,7 +127,7 @@ commercialUssageName  "Allow"
 
 ---
 
-## 动作（37 个，全部进镜像）
+## 动作（43 个，全部进镜像）
 
 ### ① MIT 动作 10 个
 

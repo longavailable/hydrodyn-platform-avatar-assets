@@ -6,8 +6,8 @@
 ```
 avatar-assets/
 ├── models/     21 款 VRM 形象（VRoid 样本 6 + MIT 水手服 1 + VRoid Hub 6 + Rocketbox 8，文件名即上游原名）
-├── anim/       10 个 VRMA 动作（MIT，tk256ailab/vrm-viewer）；anim/sw/ 下另有 27 个 Shapeweld 动作
-├── anim/tuning.json    动作播放速率（平台与 preview 共用；当前 sw/Clap2 = 1.5）
+├── anim/       10 个 VRMA 动作（MIT，tk256ailab/vrm-viewer）；anim/sw/ 下另有 27 个 Shapeweld 动作 + 6 个派生变体
+├── anim/tuning.json    动作播放速率（平台与 preview 共用；当前 sw/Clap2 = 1.5、sw/ShakeNo = 0.65）
 ├── thumbs/     21 张预览图（我们渲染的，与形象同名）
 ├── unused/     2 个未接入的旧文件（留档，勿分发）
 ├── preview/    🔴 形象/动作审阅静态页，不进镜像（serve.py 起本地服务）
@@ -68,7 +68,7 @@ git submodule update --init --recursive
 - 8 款 Microsoft Rocketbox 形象 + 27 个 Shapeweld 动作：Rocketbox 是 **MIT**
   （`Copyright (c) 2020 Microsoft`），`LICENSE-Rocketbox.md` 必须随副本分发；
   Shapeweld 按站点条款第 7 条可商用、禁止转售动作本身（授权链与 Mixamo 血缘见
-  `MOTIONS-SW.md`）。合计 **21 款形象 / 37 个动作，全部进镜像**。
+  `MOTIONS-SW.md`）。合计 **21 款形象 / 43 个动作，全部进镜像**。
 - `unused/`：许可不明或非 CC0（`avatar.vrm` 是 `licenseName = Other`），
   **不得随产品分发**。
 =======
