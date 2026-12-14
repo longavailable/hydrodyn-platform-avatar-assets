@@ -1,4 +1,3 @@
-<<<<<<< HEAD
 # avatar-assets — 数字人形象与动作
 
 平台 AI 数字人用的 3D 素材。**只有二进制资产，没有代码。**
@@ -71,6 +70,3 @@ git submodule update --init --recursive
   `MOTIONS-SW.md`）。合计 **21 款形象 / 43 个动作，全部进镜像**。
 - `unused/`：许可不明或非 CC0（`avatar.vrm` 是 `licenseName = Other`），
   **不得随产品分发**。
-=======
-README
->>>>>>> 880f2e138c9ab36693be169dc8227ddba12eeede
