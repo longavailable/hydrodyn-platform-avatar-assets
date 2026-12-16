@@ -13,6 +13,7 @@ HTTP/1.0 且不声明 Content-Length 连续传输，浏览器会在大文件上�
 """
 from __future__ import annotations
 
+import socket
 import sys
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
@@ -44,9 +45,32 @@ class Handler(SimpleHTTPRequestHandler):
         pass
 
 
+def find_free_port() -> int:
+    """让操作系统分配一个当前空闲的 TCP 端口。"""
+    import socket
+
+    with socket.socket(socket.AF_INET, socket.SOCK_STREAM) as s:
+        s.bind(("127.0.0.1", 0))
+        return s.getsockname()[1]
+
+
 def main(argv: list[str]) -> int:
-    port = int(argv[1]) if len(argv) > 1 else 8800
-    srv = ThreadingHTTPServer(("127.0.0.1", port), partial(Handler, directory=str(ROOT)))
+    preferred_port = int(argv[1]) if len(argv) > 1 else 8800
+
+    port = preferred_port
+    try:
+        srv = ThreadingHTTPServer(
+            ("127.0.0.1", port),
+            partial(Handler, directory=str(ROOT)),
+        )
+    except OSError as exc:
+        print(f"端口 {preferred_port} 不可用（{exc}），正在自动寻找空闲端口...")
+        port = find_free_port()
+        srv = ThreadingHTTPServer(
+            ("127.0.0.1", port),
+            partial(Handler, directory=str(ROOT)),
+        )
+
     print(f"serving {ROOT} on http://127.0.0.1:{port}/preview/index.html")
     try:
         srv.serve_forever()

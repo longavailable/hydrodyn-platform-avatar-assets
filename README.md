@@ -10,7 +10,7 @@ avatar-assets/
 ├── thumbs/     21 张预览图（我们渲染的，与形象同名）
 ├── unused/     2 个未接入的旧文件（留档，勿分发）
 ├── preview/    🔴 形象/动作审阅静态页，不进镜像（serve.py 起本地服务）
-├── VERSION         本仓自身的版本号（当前 0.1.0；资产变更时升补丁位）
+├── VERSION         本仓自身的版本号（当前 0.1.1；资产变更时升补丁位）
 ├── MANIFEST.json   事实快照：文件 / 字节数 / sha256 / 文件内许可声明
 ├── ASSETS.md       🔴 先读这个：逐项来源、许可、哪些是我们自己的
 ├── MOTIONS-SW.md   Shapeweld 动作的授权链与 Mixamo 血缘判定
